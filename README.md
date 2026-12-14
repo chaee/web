@@ -33,3 +33,9 @@ look the same for every visitor. The font files are not in this repo (their
 license doesn't allow redistributing them). To add or change a heading, edit
 `TEXTS` in `tools/make_text_images.py` and run it with the fonts from your
 computer; the usage is at the top of the script.
+
+## Colour themes
+
+The round button next to en/ko cycles the background through yellow, navy,
+green and teal; the choice is remembered per visitor. Colours are defined at
+the top of `style.css` (`html[data-theme=...]`) and listed in `THEMES` in `main.js`.

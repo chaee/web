@@ -12,6 +12,37 @@
 
 * { box-sizing: border-box; }
 
+/* ---------- colour themes (the round button next to en/ko) ---------- */
+html[data-theme="navy"]  { --bg: #081870; --ink: #c4c6d4; }
+html[data-theme="green"] { --bg: #004816; --ink: #c6c6c6; }
+html[data-theme="teal"]  { --bg: #4aaab6; --ink: #111; }
+/* handwritten headings are dark images: lighten them on dark backgrounds */
+html[data-theme="navy"] img.txt,
+html[data-theme="green"] img.txt { filter: invert(0.8); }
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  padding: 0.15em;
+  margin-left: -0.4em;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: inherit;            /* so the dot sizes itself to the nav text */
+}
+.theme-toggle .dot {
+  display: block;
+  width: 0.4em;
+  height: 0.4em;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink);
+  background: var(--next, #081870);   /* shows the colour you'll get next */
+  transition: transform 0.15s ease;
+}
+.theme-toggle:hover .dot { transform: scale(1.2); }
+.theme-toggle:focus-visible { outline: 1.5px solid var(--ink); outline-offset: 2px; border-radius: 50%; }
+
 html, body {
   margin: 0;
   min-height: 100%;
@@ -64,6 +95,9 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 }
 .hline { left: 0; right: 0; bottom: -6px; width: 100%; height: 12px; }
 .vline { top: 0; bottom: 0; left: var(--left); width: 12px; height: 100%; margin-left: -6px; }
+/* the wiggly line under news / activities, traced from the mockup:
+   its height scales with the page width so the wiggle keeps its shape */
+.hline.wiggle { height: 2.5vw; bottom: -1.15vw; }
 .hline path, .vline path {
   fill: none;
   stroke: var(--line);

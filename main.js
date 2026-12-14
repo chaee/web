@@ -35,6 +35,34 @@
     apply(lang);
   });
 
+  // ---------- colour theme (round button next to en/ko) ----------
+  var THEMES = [
+    { name: "yellow", bg: "#ffc20a" },
+    { name: "navy",   bg: "#081870" },
+    { name: "green",  bg: "#004816" },
+    { name: "teal",   bg: "#4aaab6" },
+  ];
+  function themeIndex() {
+    var cur = root.getAttribute("data-theme") || "yellow";
+    for (var i = 0; i < THEMES.length; i++) if (THEMES[i].name === cur) return i;
+    return 0;
+  }
+  function applyTheme(i) {
+    var t = THEMES[i];
+    if (t.name === "yellow") root.removeAttribute("data-theme");
+    else root.setAttribute("data-theme", t.name);
+    var next = THEMES[(i + 1) % THEMES.length];
+    var btn = document.querySelector(".theme-toggle");
+    if (btn) btn.style.setProperty("--next", next.bg);
+  }
+  applyTheme(themeIndex());
+  document.addEventListener("click", function (e) {
+    if (!(e.target.closest && e.target.closest(".theme-toggle"))) return;
+    var i = (themeIndex() + 1) % THEMES.length;
+    applyTheme(i);
+    try { localStorage.setItem("theme", THEMES[i].name); } catch (err) {}
+  });
+
   // ---------- render news / activities ----------
   function render(listId, items) {
     var el = document.getElementById(listId);

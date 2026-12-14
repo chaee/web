@@ -9,14 +9,14 @@
 window.SITE_DATA = {
   news: [
     {
-      date: "2027/08",
-      en: "the humanet3 group was extended by the Max Planck Society for 2027–2028",
-      ko: "humanet3 그룹이 막스 플랑크 소사이어티로부터 2027–2028년 연장 지원을 받았다",
-    },
-    {
       date: "2026/09/30",
       en: "the <a href=\"https://www.ifbhh.de/die-ifb-hamburg/presse/archiv/foerderung-fuer-soziale-innovationen-das-sind-die-neuen-updatehamburg-projekte-2026-14690\">MERA project</a> was selected for #UpdateHamburg 2026 funding by IFB Hamburg",
       ko: "<a href=\"https://www.ifbhh.de/die-ifb-hamburg/presse/archiv/foerderung-fuer-soziale-innovationen-das-sind-die-neuen-updatehamburg-projekte-2026-14690\">MERA 프로젝트</a>가 IFB 함부르크의 #UpdateHamburg 2026 지원 사업에 선정되었다",
+    },
+    {
+      date: "2026/08",
+      en: "the humanet3 group was extended by the Max Planck Society for 2027–2028",
+      ko: "humanet3 그룹이 막스 플랑크 소사이어티로부터 2027–2028년 연장 지원을 받았다",
     },
     {
       date: "2026/07",

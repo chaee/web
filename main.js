@@ -85,7 +85,6 @@
           photo.setAttribute("role", "button");
           photo.setAttribute("tabindex", "0");
           photo.setAttribute("aria-label", "Show another photo");
-          photo.title = "click for another photo";
           photo.addEventListener("click", show);
           photo.addEventListener("keydown", function (e) {
             if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); }

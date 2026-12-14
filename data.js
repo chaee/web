@@ -7,7 +7,31 @@
 
 window.SITE_DATA = {
   news: [
-    // { date: "2026/12/20", en: "Something happened", ko: "무슨 일이 있었다" },
+    {
+      date: "2026/01",
+      en: "Elderbot was featured in the “Future of Medicine” issue of <a href=\"https://www.mpg.de/26266092/MPF_2026_1\">MaxPlanckForschung</a>",
+      ko: "Elderbot이 막스 플랑크 연구 잡지 <a href=\"https://www.mpg.de/26266092/MPF_2026_1\">MaxPlanckForschung</a> “Future of Medicine” 호에 소개되었다",
+    },
+    {
+      date: "2025/11",
+      en: "received an EASP Seedcorn Grant for “The Social Norms of AI-Assisted Communication”",
+      ko: "“The Social Norms of AI-Assisted Communication” 프로젝트로 유럽사회심리학회(EASP) Seedcorn Grant를 받았다",
+    },
+    {
+      date: "2025/06",
+      en: "won the Best Research Environment Award of Die Junge Akademie",
+      ko: "Die Junge Akademie의 Best Research Environment Award를 받았다",
+    },
+    {
+      date: "2025/01",
+      en: "the humanet3 group was portrayed in <a href=\"https://www.mpg.de/24338811/MPF_2025_1\">MaxPlanckForschung</a> (“Brave New Online World”)",
+      ko: "humanet3 그룹이 <a href=\"https://www.mpg.de/24338811/MPF_2025_1\">MaxPlanckForschung</a>에 소개되었다 (“Brave New Online World”)",
+    },
+    {
+      date: "2024/11",
+      en: "the Elderbot project received funding from the Werner Otto Stiftung",
+      ko: "Elderbot 프로젝트가 Werner Otto 재단의 연구비를 받았다",
+    },
   ],
 
   activities: [
@@ -42,21 +66,6 @@ window.SITE_DATA = {
       ko: "베를린 하르나크 하우스에서 열린 <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a>의 프로그램 위원장을 맡았다",
     },
     {
-      date: "2026/01",
-      en: "Elderbot was featured in the “Future of Medicine” issue of <a href=\"https://www.mpg.de/26266092/MPF_2026_1\">MaxPlanckForschung</a>",
-      ko: "Elderbot이 막스 플랑크 연구 잡지 <a href=\"https://www.mpg.de/26266092/MPF_2026_1\">MaxPlanckForschung</a> “Future of Medicine” 호에 소개되었다",
-    },
-    {
-      date: "2025/11",
-      en: "received an EASP Seedcorn Grant for “The Social Norms of AI-Assisted Communication”",
-      ko: "“The Social Norms of AI-Assisted Communication” 프로젝트로 유럽사회심리학회(EASP) Seedcorn Grant를 받았다",
-    },
-    {
-      date: "2025/06",
-      en: "won the Best Research Environment Award of Die Junge Akademie",
-      ko: "Die Junge Akademie의 Best Research Environment Award를 받았다",
-    },
-    {
       date: "2025/06",
       en: "presented a “(Digital) Public Space and Democracy” workshop at the Long Night of Sciences, MPIB Berlin",
       ko: "베를린 과학의 밤(Long Night of Sciences)에서 “(Digital) Public Space and Democracy” 워크숍을 진행했다",
@@ -75,16 +84,6 @@ window.SITE_DATA = {
       date: "2025/02/13",
       en: "organised the workshop “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2025\">Re-imagining Digital Public Spaces for Democracy</a>” at MPIB Berlin",
       ko: "막스 플랑크 인간발달연구소에서 워크숍 “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2025\">Re-imagining Digital Public Spaces for Democracy</a>”를 기획했다",
-    },
-    {
-      date: "2025/01",
-      en: "the humanet3 group was portrayed in <a href=\"https://www.mpg.de/24338811/MPF_2025_1\">MaxPlanckForschung</a> (“Brave New Online World”)",
-      ko: "humanet3 그룹이 <a href=\"https://www.mpg.de/24338811/MPF_2025_1\">MaxPlanckForschung</a>에 소개되었다 (“Brave New Online World”)",
-    },
-    {
-      date: "2024/11",
-      en: "the Elderbot project received funding from the Werner Otto Stiftung",
-      ko: "Elderbot 프로젝트가 Werner Otto 재단의 연구비를 받았다",
     },
     {
       date: "2024/06",

@@ -39,6 +39,8 @@ a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-under
 /* ---------- language switching ---------- */
 html[data-lang="en"] [lang="ko"]:not(html) { display: none !important; }
 html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
+/* Korean wraps between words, not inside them */
+:lang(ko) { word-break: keep-all; }
 
 /* ---------- page frame ---------- */
 .page {

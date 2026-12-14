@@ -28,8 +28,8 @@ window.SITE_DATA = {
     },
     {
       date: "2026/11",
-      en: "gave a talk at Prof. Stefan Schmid's group at TU Berlin: “Computing Human-Centered AI: Measuring trust, safety, and loneliness” (<a href=\"https://docs.google.com/presentation/d/1blByjs8HryhxS7LJ7Rr8P9t4NuwxtoVHYo9Wnw6K7xU/edit?usp=sharing\">slides</a>)",
-      ko: "베를린 공대 Stefan Schmid 교수 연구실에서 “Computing Human-Centered AI: Measuring trust, safety, and loneliness” 발표를 했다 (<a href=\"https://docs.google.com/presentation/d/1blByjs8HryhxS7LJ7Rr8P9t4NuwxtoVHYo9Wnw6K7xU/edit?usp=sharing\">발표 자료</a>)",
+      en: "gave a talk at Prof. Stefan Schmid's group at TU Berlin: “Computing Human-Centered AI: Measuring trust, safety, and loneliness”",
+      ko: "베를린 공대 Stefan Schmid 교수 연구실에서 “Computing Human-Centered AI: Measuring trust, safety, and loneliness” 발표를 했다",
     },
     {
       date: "2026/05/07",

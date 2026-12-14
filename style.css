@@ -195,6 +195,52 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 .about-photo.clickable { cursor: pointer; }
 .about-photo.clickable:focus-visible { outline: 1.5px solid var(--ink); outline-offset: 4px; }
 
+/* ---------- hand-drawn icons (traced from the mockups); colour follows the theme ---------- */
+.icon {
+  display: inline-block;
+  background: var(--ink);
+  -webkit-mask: var(--icon) center / contain no-repeat;
+          mask: var(--icon) center / contain no-repeat;
+}
+.icon-star      { --icon: url("img/icons/star.svg");      width: 1em;    height: 0.95em; }
+.icon-tri-left  { --icon: url("img/icons/tri-left.svg");  width: 0.75em; height: 1.15em; }
+.icon-tri-right { --icon: url("img/icons/tri-right.svg"); width: 0.75em; height: 1em; }
+
+.post-star { display: inline-block; vertical-align: -0.1em; margin-left: 0.2em; text-decoration: none !important; }
+.post-star .icon { transition: transform 0.15s ease; }
+.post-star:hover .icon { transform: rotate(-12deg) scale(1.15); }
+
+/* ---------- blog post page ---------- */
+.post-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 clamp(1rem, 4vw, 4rem);
+  font-size: clamp(1.3rem, 2.2vw, 2.2rem);
+}
+.post-nav .tri { display: inline-flex; padding: 0.2em; }
+.post-nav a.tri:hover .icon { transform: scale(1.12); }
+.post-nav .tri .icon { transition: transform 0.15s ease; }
+.post-nav .tri.disabled { opacity: 0.25; }
+.post-nav time { font-variant-numeric: tabular-nums; }
+.post-title {
+  margin: 0;
+  text-align: center;
+  font-weight: 400;
+  font-size: clamp(1.3rem, 2.2vw, 2.2rem);
+  padding: 0 1rem;
+}
+.post-photo { margin: 3rem auto 0; width: 55%; max-width: 20rem; }
+.post-photo img { display: block; width: 100%; height: auto; }
+.post-body {
+  font-size: clamp(1.05rem, 1.7vw, 1.6rem);
+  line-height: 1.3;
+  max-width: 46rem;
+}
+.post-body p { margin: 0 0 0.9em; }
+.post-body a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
 /* ---------- cv page ---------- */
 .sidebar { text-align: center; }
 .cv-switch {
@@ -260,6 +306,11 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   .cv-list dd { margin-bottom: 0.8rem; }
   .cv-list dt { font-size: 0.9em; opacity: 0.75; }
   .about-photo { width: 60%; margin-top: 1.25rem; }
+  .post-titles { display: grid !important; row-gap: 0.75rem; padding: 1.25rem 0 1.5rem; }
+  .post-titles .hline.wiggle { display: none; }
+  .post-nav { justify-content: center; gap: 2rem; padding: 0 16px; }
+  .post-photo { width: 60%; margin-top: 1.5rem; }
+  .post-body { padding-top: 1rem !important; }
   .cv h3 { font-size: 1.6em; }
   .cv, .cv-list, .cv-list dd { min-width: 0; overflow-wrap: anywhere; }
 }

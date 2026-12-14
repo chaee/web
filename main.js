@@ -110,7 +110,9 @@
       var iso = it.date.replace(/\//g, "-");
       return '<li><time datetime="' + iso + '">' + it.date + "</time>" +
         '<span class="text"><span lang="en">' + it.en + '</span>' +
-        '<span lang="ko">' + (it.ko || it.en) + "</span></span></li>";
+        '<span lang="ko">' + (it.ko || it.en) + "</span>" +
+        (it.post ? ' <a class="post-star" href="blog/' + it.post + '.html" aria-label="blog post"><span class="icon icon-star"></span></a>' : "") +
+        "</span></li>";
     }).join("");
   }
 

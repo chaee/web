@@ -1,5 +1,15 @@
-# GitHub Pages runs Jekyll so about-carousel.json can list the carousel images.
+# GitHub Pages runs Jekyll for two things:
+#  - about-carousel.json: the list of about-page photos
+#  - the blog: each Markdown file in _posts/ becomes blog/<file name>.html
 # Everything else is served as-is (pages have no front matter).
 exclude:
   - README.md
   - tools/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:year-:month-:day-:title.html

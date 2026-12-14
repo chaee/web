@@ -46,3 +46,29 @@ Put images (jpg, png, gif, webp, avif) in `about-carousel/` and push; the about
 page shows one at random on each visit. GitHub Pages' Jekyll build writes the
 list of files into `about-carousel.json` automatically. In a local preview
 (`python3 -m http.server`) that list isn't built, so no photo appears there.
+
+## Blog posts
+
+Each post is a Markdown file in `_posts/`, named `YYYY-MM-DD-short-name.md`.
+It is published as `blog/YYYY-MM-DD-short-name.html`. The ◁ ▷ arrows on a post
+go to the previous / next post by date.
+
+```markdown
+---
+title: The time has come
+title_ko: 드디어 때가 왔다          # optional; English title is used if missing
+image: about-carousel/mpib.jpg     # optional photo, path from the site root
+---
+
+English text. Leave an empty line between paragraphs.
+Links: [text](https://example.org)
+
+<!--ko-->
+
+한국어 본문 (optional; everything after <!--ko--> is the Korean version)
+```
+
+To put a ☆ star next to a news or activities entry, add
+`post: "YYYY-MM-DD-short-name",` to that entry in `data.js`.
+Posts only appear on the live site (GitHub Pages builds them), not in a
+`python3 -m http.server` preview.

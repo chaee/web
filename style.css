@@ -162,7 +162,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 .more-toggle[aria-expanded="true"] .icon { transform: rotate(45deg); }          /* + turns into × */
 .more-toggle[aria-expanded="true"]:hover .icon { transform: rotate(45deg) scale(1.12); }
 .more-toggle:focus-visible { outline: 1.5px solid var(--ink); outline-offset: 2px; }
-.entries:not(.expanded) li.extra { display: none; }
+.entries li.extra { display: none; }
 
 /* ---------- body ---------- */
 .content { flex: 1; align-items: start; }

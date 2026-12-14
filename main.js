@@ -128,24 +128,25 @@
   render("news-list", data.news);
   render("activities-list", data.activities);
 
-  // ---------- show the latest 5; the hand-drawn + shows the rest (and × hides them again) ----------
-  var LATEST = 5;
-  ["news-list", "activities-list"].forEach(function (id) {
+  // ---------- show the latest few; each + shows a few more; × (when all are shown) goes back ----------
+  var STEP = { "news-list": 3, "activities-list": 5 };
+  Object.keys(STEP).forEach(function (id) {
     var ul = document.getElementById(id);
-    if (!ul) return;
-    var items = ul.children;
-    for (var i = LATEST; i < items.length; i++) items[i].classList.add("extra");
-    var buttons = document.querySelectorAll('.more-toggle[data-list="' + id + '"]');
-    buttons.forEach(function (btn) {
-      if (items.length > LATEST) btn.hidden = false;
-      btn.addEventListener("click", function () {
-        var open = ul.classList.toggle("expanded");
-        buttons.forEach(function (b) {
-          b.setAttribute("aria-expanded", open ? "true" : "false");
-          b.setAttribute("aria-label", open ? "show fewer" : "show all");
-        });
-      });
+    var btn = document.querySelector('.more-toggle[data-list="' + id + '"]');
+    if (!ul || !btn) return;
+    var items = ul.children, step = STEP[id], shown = step;
+    var update = function () {
+      for (var i = 0; i < items.length; i++) items[i].classList.toggle("extra", i >= shown);
+      var all = shown >= items.length;
+      btn.setAttribute("aria-expanded", all ? "true" : "false");
+      btn.setAttribute("aria-label", all ? "show fewer" : "show " + Math.min(step, items.length - shown) + " more");
+    };
+    if (items.length > step) btn.hidden = false;
+    btn.addEventListener("click", function () {
+      shown = shown >= items.length ? step : shown + step;
+      update();
     });
+    update();
   });
 
   // ---------- cv page: short / long switch ----------

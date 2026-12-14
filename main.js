@@ -63,31 +63,35 @@
     try { localStorage.setItem("theme", THEMES[i].name); } catch (err) {}
   });
 
-  // ---------- about page: random photo from about-carousel/; click for another ----------
+  // ---------- about page: photos from about-carousel/ in file-name order; click for the next ----------
   var photo = document.querySelector(".about-photo");
   if (photo && window.fetch) {
     fetch("about-carousel.json", { cache: "no-cache" })
       .then(function (r) { return r.json(); })
       .then(function (names) {
         if (!names || !names.length) return;
+        // alphabetical, ignoring upper/lower case; numbers in natural order (2 before 10)
+        var stem = function (n) { return n.replace(/\.[^.]+$/, ""); };   // compare without extension, like Finder
+        names.sort(function (a, b) { return stem(a).localeCompare(stem(b), undefined, { sensitivity: "base", numeric: true }); });
         var img = photo.querySelector("img");
-        var current = -1;
-        var show = function () {
-          var i = Math.floor(Math.random() * names.length);
-          if (names.length > 1) while (i === current) i = Math.floor(Math.random() * names.length);
-          current = i;
-          img.src = "about-carousel/" + encodeURIComponent(names[i]);
+        var caption = photo.querySelector("figcaption");
+        var current = 0;
+        var show = function (i) {
+          current = (i + names.length) % names.length;
+          img.src = "about-carousel/" + encodeURIComponent(names[current]);
+          img.alt = names[current].replace(/\.[^.]+$/, "");
+          if (caption) caption.textContent = img.alt;      // file name without extension
         };
         img.onload = function () { photo.hidden = false; };
-        show();
+        show(0);
         if (names.length > 1) {
           photo.classList.add("clickable");
           photo.setAttribute("role", "button");
           photo.setAttribute("tabindex", "0");
-          photo.setAttribute("aria-label", "Show another photo");
-          photo.addEventListener("click", show);
+          photo.setAttribute("aria-label", "Show the next photo");
+          photo.addEventListener("click", function () { show(current + 1); });
           photo.addEventListener("keydown", function (e) {
-            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); }
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(current + 1); }
           });
         }
       })

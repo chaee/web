@@ -7,7 +7,7 @@
 #   YYYY-MM-DD-short-name.md     e.g. _posts/2027-01-20-winter-school.md
 # The date in the file name is the post date (and sets the ◁ ▷ order);
 # the post appears at  blog/2027-01-20-winter-school.html
-# To put a ☆ next to a news/activities entry, add to that entry in data.js:
+# To put a blob icon next to a news/activities entry, add to that entry in data.js:
 #   post: "2027-01-20-winter-school",
 #
 # Lines starting with # inside these --- lines are comments.

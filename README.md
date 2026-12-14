@@ -70,7 +70,7 @@ Links: [text](https://example.org)
 한국어 본문 (optional; everything after <!--ko--> is the Korean version)
 ```
 
-To put a ☆ star next to a news or activities entry, add
+To put a blob icon next to a news or activities entry, add
 `post: "YYYY-MM-DD-short-name",` to that entry in `data.js`.
 Posts only appear on the live site (GitHub Pages builds them), not in a
 `python3 -m http.server` preview.

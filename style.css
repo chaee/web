@@ -202,7 +202,11 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   -webkit-mask: var(--icon) center / contain no-repeat;
           mask: var(--icon) center / contain no-repeat;
 }
-.icon-star      { --icon: url("img/icons/star.svg");      width: 1em;    height: 0.95em; }
+.icon-blob-1, .icon-blob-2, .icon-blob-3, .icon-blob-4 { width: 1.1em; height: 0.9em; }
+.icon-blob-1 { --icon: url("img/icons/blob-1.svg"); }
+.icon-blob-2 { --icon: url("img/icons/blob-2.svg"); }
+.icon-blob-3 { --icon: url("img/icons/blob-3.svg"); }
+.icon-blob-4 { --icon: url("img/icons/blob-4.svg"); }
 .icon-tri-left  { --icon: url("img/icons/tri-left.svg");  width: 0.75em; height: 1.15em; }
 .icon-tri-right { --icon: url("img/icons/tri-right.svg"); width: 0.75em; height: 1em; }
 

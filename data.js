@@ -3,7 +3,7 @@
 // Newest entries first. Each entry has a date plus English and Korean text.
 // Dates: YYYY/MM/DD, or YYYY/MM when the day isn't known.
 // Text may contain simple HTML, e.g. <a href="...">link</a>.
-// Optional post: "<file name in _posts/ without .md>" adds a star linking to that blog post.
+// Optional post: "<file name in _posts/ without .md>" adds a blob icon linking to that blog post.
 // ------------------------------------------------------------------
 
 window.SITE_DATA = {

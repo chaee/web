@@ -98,6 +98,14 @@
       .catch(function () { /* no list (e.g. local preview): show nothing */ });
   }
 
+  // each blog post gets one of four hand-drawn blobs, picked from its name
+  // (looks random, but the same post always shows the same blob)
+  function blobFor(name) {
+    var h = 0;
+    for (var i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) >>> 0;
+    return (h % 4) + 1;
+  }
+
   // ---------- render news / activities ----------
   function render(listId, items) {
     var el = document.getElementById(listId);
@@ -111,7 +119,7 @@
       return '<li><time datetime="' + iso + '">' + it.date + "</time>" +
         '<span class="text"><span lang="en">' + it.en + '</span>' +
         '<span lang="ko">' + (it.ko || it.en) + "</span>" +
-        (it.post ? ' <a class="post-star" href="blog/' + it.post + '.html" aria-label="blog post"><span class="icon icon-star"></span></a>' : "") +
+        (it.post ? ' <a class="post-star" href="blog/' + it.post + '.html" aria-label="blog post"><span class="icon icon-blob-' + blobFor(it.post) + '"></span></a>' : "") +
         "</span></li>";
     }).join("");
   }

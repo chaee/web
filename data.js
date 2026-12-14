@@ -63,8 +63,8 @@ window.SITE_DATA = {
     },
     {
       date: "2025/05",
-      en: "joined the UNODA and SIPRI expert panel on responsible AI for international peace and security in New York",
-      ko: "뉴욕에서 열린 UNODA·SIPRI 국제 평화와 안보를 위한 책임 있는 AI 전문가 패널에 참여했다",
+      en: "joined the <a href=\"https://airesponsibly.net/news_events/2025/unoda/\">UNODA and SIPRI expert panel</a> on responsible AI for international peace and security in New York",
+      ko: "뉴욕에서 열린 UNODA·SIPRI 국제 평화와 안보를 위한 <a href=\"https://airesponsibly.net/news_events/2025/unoda/\">책임 있는 AI 전문가 패널</a>에 참여했다",
     },
     {
       date: "2025/04",

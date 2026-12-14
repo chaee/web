@@ -146,20 +146,17 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   font-size: clamp(2rem, 3vw, 3rem);
 }
 
-/* ---------- + next to news / activities: show the rest of the list ---------- */
-.section-title { position: relative; }
+/* ---------- + under news / activities: show the rest of the list ---------- */
 .more-toggle {
-  position: absolute;
-  right: clamp(1rem, 2.5vw, 3rem);
-  top: 50%;
-  transform: translateY(-50%);
-  display: inline-flex;
-  padding: 0.15em;
+  display: flex;
+  margin: 0.4rem auto 0;
+  padding: 0.25em;
   border: 0;
   background: none;
   cursor: pointer;
-  font-size: 0.85em;
+  font-size: clamp(1.6rem, 2.4vw, 2.4rem);
 }
+.more-toggle[hidden] { display: none; }
 .more-toggle .icon { transition: transform 0.2s ease; }
 .more-toggle:hover .icon { transform: scale(1.12); }
 .more-toggle[aria-expanded="true"] .icon { transform: rotate(45deg); }          /* + turns into × */

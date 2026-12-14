@@ -57,8 +57,8 @@ window.SITE_DATA = {
     },
     {
       date: "2026/05/07",
-      en: "Elderbot went on tour with the science exhibition ship MS Wissenschaft (“Medizin der Zukunft”), until 30 September",
-      ko: "Elderbot이 과학 전시선 MS Wissenschaft의 순회 전시 “Medizin der Zukunft”에 9월 30일까지 전시되었다",
+      en: "Elderbot went on tour with the science exhibition ship <a href=\"https://ms-wissenschaft.de/de/\">MS Wissenschaft</a> (“Medizin der Zukunft”), until 30 September (<a href=\"https://www.mpib-berlin.mpg.de/newsroom/meldung/ms-wissenschaft-2026\">MPIB news</a>)",
+      ko: "Elderbot이 과학 전시선 <a href=\"https://ms-wissenschaft.de/de/\">MS Wissenschaft</a>의 순회 전시 “Medizin der Zukunft”에 9월 30일까지 전시되었다 (<a href=\"https://www.mpib-berlin.mpg.de/newsroom/meldung/ms-wissenschaft-2026\">MPIB 소식</a>)",
     },
     {
       date: "2026/05",

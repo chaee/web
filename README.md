@@ -50,6 +50,8 @@ list of files into `about-carousel.json` automatically. In a local preview
 ## Blog posts
 
 Each post is a Markdown file in `_posts/`, named `YYYY-MM-DD-short-name.md`.
+`_drafts/example-post.md` shows all the Markdown you can use (links, lists,
+images, quotes, …); it is never published. Copy it into `_posts/` to start a post.
 It is published as `blog/YYYY-MM-DD-short-name.html`. The ◁ ▷ arrows on a post
 go to the previous / next post by date.
 

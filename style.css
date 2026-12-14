@@ -240,6 +240,17 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 }
 .post-body p { margin: 0 0 0.9em; }
 .post-body a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.post-body h2, .post-body h3 { font-weight: 700; line-height: 1.2; margin: 1.4em 0 0.5em; }
+.post-body h2 { font-size: 1.15em; }
+.post-body h3 { font-size: 1em; }
+.post-body ul, .post-body ol { margin: 0 0 0.9em; padding-left: 1.3em; }
+.post-body li { margin-bottom: 0.2em; }
+.post-body blockquote { margin: 0 0 0.9em; padding-left: 0.9em; border-left: 1.5px solid var(--line); font-style: italic; }
+.post-body img { display: block; max-width: 100%; height: auto; margin: 0.5em 0 1em; }
+.post-body code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85em; }
+.post-body pre { margin: 0 0 0.9em; padding: 0.8em 1em; overflow-x: auto; border: 1.3px solid var(--line); }
+.post-body hr { border: 0; border-top: 1.3px solid var(--line); margin: 1.5em 0; }
+.post-body .footnotes { font-size: 0.8em; margin-top: 2em; }
 
 /* ---------- cv page ---------- */
 .sidebar { text-align: center; }

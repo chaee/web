@@ -28,7 +28,7 @@ Then open http://localhost:8000.
 ## Handwritten headings
 
 The name and headings are transparent SVG images in `img/text/`, drawn from the
-마롱또박일기 font (Bold for the name, Medium for headings) so they
+마롱또박일기 Medium font so they
 look the same for every visitor. The font files are not in this repo (their
 license doesn't allow redistributing them). To add or change a heading, edit
 `TEXTS` in `tools/make_text_images.py` and run it with the fonts from your

@@ -7,8 +7,7 @@ repo; only the images they produce are. To change or add a heading, edit TEXTS
 below and run, with the fonts from your computer:
 
     pip install fonttools uharfbuzz
-    python3 tools/make_text_images.py --bold path/to/mr_neat_bold.ttf \
-                                      --medium path/to/mr_neat_medium.ttf
+    python3 tools/make_text_images.py --medium path/to/mr_neat_medium.ttf
 
 Output: img/text/<id>.svg, plus img/text/manifest.json (sizes, used for the
 <img width/height> attributes).
@@ -28,9 +27,9 @@ INK = "#111"
 
 # id: (font, text, letter-spacing in em)
 TEXTS = {
-    # name — 마롱또박일기 Bold (mr_neat_bold)
-    "name-en": ("bold", "Chaewon Yun", 0.06),
-    "name-ko": ("bold", "윤채원", 0.06),
+    # name — 마롱또박일기 Medium (mr_neat_medium)
+    "name-en": ("medium", "Chaewon Yun", 0.06),
+    "name-ko": ("medium", "윤채원", 0.06),
     # page / column titles — 마롱또박일기 Medium (mr_neat_medium)
     "news-en": ("medium", "news", 0.2),
     "news-ko": ("medium", "소식", 0.2),
@@ -101,12 +100,12 @@ def layout(tt, font_path, text, tracking):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--bold", required=True, help="마롱또박일기 bold (mr_neat_bold) .ttf")
+    ap.add_argument("--bold", help="마롱또박일기 bold (mr_neat_bold) .ttf; only needed if a TEXTS entry uses \"bold\"")
     ap.add_argument("--medium", required=True, help="마롱또박일기 medium (mr_neat_medium) .ttf")
     ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "..", "img", "text"))
     args = ap.parse_args()
 
-    paths = {"bold": args.bold, "medium": args.medium}
+    paths = {k: v for k, v in {"bold": args.bold, "medium": args.medium}.items() if v}
     fonts = {k: TTFont(p) for k, p in paths.items()}
 
     # lay everything out first, so every image can share one vertical box:

@@ -1,4 +1,29 @@
 /* ------------------------------------------------------------------
+   Fonts: Mr Goodday Bold (name) and Mr Neat Medium (headings).
+   local() uses the copy installed on the visitor's device; several
+   spellings are listed because the installed name can vary.
+   Devices without the fonts fall back to Helvetica.
+   To show them to every visitor, put the font files in fonts/ and add
+   e.g.  url("fonts/mr_goodday_bold.woff2") format("woff2")  to each src.
+------------------------------------------------------------------- */
+@font-face {
+  font-family: "Site Name";
+  src: local("mr_goodday_bold"), local("mr_goodday Bold"), local("mr_goodday-Bold"),
+       local("Mr Goodday Bold"), local("MrGoodday-Bold"), local("MrGoodday Bold"),
+       local("Mr. Goodday Bold"), local("Mr_Goodday_Bold"), local("Mr Goodday");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Site Hand";
+  src: local("mr_neat_medium"), local("mr_neat Medium"), local("mr_neat-Medium"),
+       local("Mr Neat Medium"), local("MrNeat-Medium"), local("MrNeat Medium"),
+       local("Mr. Neat Medium"), local("Mr_Neat_Medium"), local("Mr Neat");
+  font-weight: 500;
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------
    Chaewon Yun — personal website
    Colors, fonts and layout sizes live in :root so they are easy to tweak.
 ------------------------------------------------------------------- */
@@ -7,7 +32,8 @@
   --ink: #111;
   --line: #2b2b2b;
   --left: 40%;            /* width of the left column (news) */
-  --hand: "Gaegu", "Comic Sans MS", cursive;
+  --name: "Site Name", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --hand: "Site Hand", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --sans: "Helvetica Neue", Helvetica, Arial, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
 }
 
@@ -64,7 +90,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 .name {
   margin: 0;
   text-align: center;
-  font-family: var(--hand);
+  font-family: var(--name);
   font-weight: 700;
   font-size: clamp(2.2rem, 4.4vw, 4.4rem);
   letter-spacing: 0.08em;
@@ -99,7 +125,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   margin: 0;
   text-align: center;
   font-family: var(--hand);
-  font-weight: 700;
+  font-weight: 500;
   font-size: clamp(1.6rem, 2.8vw, 2.8rem);
   letter-spacing: 0.2em;
 }
@@ -134,6 +160,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 }
 .prose h3 {
   font-family: var(--hand);
+  font-weight: 500;
   font-size: 1.6em;
   letter-spacing: 0.08em;
   margin: 2rem 0 0.5rem;
@@ -161,6 +188,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 }
 .cv h3 {
   font-family: var(--hand);
+  font-weight: 500;
   font-size: 1.75em;
   letter-spacing: 0.08em;
   margin: 2.25rem 0 0.6rem;

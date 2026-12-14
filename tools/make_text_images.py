@@ -2,13 +2,13 @@
 """
 Draw the site's handwritten headings as transparent SVG images.
 
-The fonts (Marong / THE SLOW MIND, all rights reserved) are NOT stored in this
+The fonts (마롱또박일기 by THE SLOW MIND, all rights reserved) are NOT stored in this
 repo; only the images they produce are. To change or add a heading, edit TEXTS
 below and run, with the fonts from your computer:
 
     pip install fonttools uharfbuzz
-    python3 tools/make_text_images.py --goodday path/to/mr_goodday_bold.ttf \
-                                      --neat path/to/mr_neat_medium.ttf
+    python3 tools/make_text_images.py --bold path/to/mr_neat_bold.ttf \
+                                      --medium path/to/mr_neat_medium.ttf
 
 Output: img/text/<id>.svg, plus img/text/manifest.json (sizes, used for the
 <img width/height> attributes).
@@ -27,32 +27,32 @@ INK = "#111"
 
 # id: (font, text, letter-spacing in em)
 TEXTS = {
-    # name — mr_goodday_bold
-    "name-en": ("goodday", "Chaewon Yun", 0.06),
-    "name-ko": ("goodday", "윤채원", 0.06),
-    # page / column titles — mr_neat_medium
-    "news-en": ("neat", "news", 0.2),
-    "news-ko": ("neat", "소식", 0.2),
-    "activities-en": ("neat", "activities", 0.2),
-    "activities-ko": ("neat", "활동", 0.2),
-    "about-en": ("neat", "about", 0.2),
-    "about-ko": ("neat", "소개", 0.2),
-    "cv": ("neat", "cv", 0.2),
-    # section headings — mr_neat_medium
-    "contact-en": ("neat", "contact", 0.04),
-    "contact-ko": ("neat", "연락처", 0.04),
-    "education-en": ("neat", "education", 0.04),
-    "education-ko": ("neat", "학력", 0.04),
-    "publications-en": ("neat", "publications", 0.04),
-    "publications-ko": ("neat", "논문 및 출판", 0.04),
-    "grants-en": ("neat", "grants, awards & funding", 0.04),
-    "grants-ko": ("neat", "연구비 및 수상", 0.04),
-    "experience-en": ("neat", "research & professional experience", 0.04),
-    "experience-ko": ("neat", "연구 및 경력", 0.04),
-    "talks-en": ("neat", "selected invited talks & presentations", 0.04),
-    "talks-ko": ("neat", "초청 강연 및 발표", 0.04),
-    "service-en": ("neat", "peer review, science communication & training", 0.04),
-    "service-ko": ("neat", "심사, 과학 커뮤니케이션 및 교육", 0.04),
+    # name — 마롱또박일기 Bold (mr_neat_bold)
+    "name-en": ("bold", "Chaewon Yun", 0.06),
+    "name-ko": ("bold", "윤채원", 0.06),
+    # page / column titles — 마롱또박일기 Medium (mr_neat_medium)
+    "news-en": ("medium", "news", 0.2),
+    "news-ko": ("medium", "소식", 0.2),
+    "activities-en": ("medium", "activities", 0.2),
+    "activities-ko": ("medium", "활동", 0.2),
+    "about-en": ("medium", "about", 0.2),
+    "about-ko": ("medium", "소개", 0.2),
+    "cv": ("medium", "cv", 0.2),
+    # section headings — 마롱또박일기 Medium
+    "contact-en": ("medium", "contact", 0.04),
+    "contact-ko": ("medium", "연락처", 0.04),
+    "education-en": ("medium", "education", 0.04),
+    "education-ko": ("medium", "학력", 0.04),
+    "publications-en": ("medium", "publications", 0.04),
+    "publications-ko": ("medium", "논문 및 출판", 0.04),
+    "grants-en": ("medium", "grants, awards & funding", 0.04),
+    "grants-ko": ("medium", "연구비 및 수상", 0.04),
+    "experience-en": ("medium", "research & professional experience", 0.04),
+    "experience-ko": ("medium", "연구 및 경력", 0.04),
+    "talks-en": ("medium", "selected invited talks & presentations", 0.04),
+    "talks-ko": ("medium", "초청 강연 및 발표", 0.04),
+    "service-en": ("medium", "peer review, science communication & training", 0.04),
+    "service-ko": ("medium", "심사, 과학 커뮤니케이션 및 교육", 0.04),
 }
 
 
@@ -83,12 +83,12 @@ def layout(tt, font_path, text, tracking):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--goodday", required=True, help="mr_goodday_bold .ttf")
-    ap.add_argument("--neat", required=True, help="mr_neat_medium .ttf")
+    ap.add_argument("--bold", required=True, help="마롱또박일기 bold (mr_neat_bold) .ttf")
+    ap.add_argument("--medium", required=True, help="마롱또박일기 medium (mr_neat_medium) .ttf")
     ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "..", "img", "text"))
     args = ap.parse_args()
 
-    paths = {"goodday": args.goodday, "neat": args.neat}
+    paths = {"bold": args.bold, "medium": args.medium}
     fonts = {k: TTFont(p) for k, p in paths.items()}
 
     # lay everything out first, so every image can share one vertical box:

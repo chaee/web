@@ -39,8 +39,8 @@ window.SITE_DATA = {
     },
     {
       date: "2025/06",
-      en: "won the <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a> of Die Junge Akademie",
-      ko: "Die Junge Akademie의 <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a>를 받았다",
+      en: "humanet3 group won the <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a>",
+      ko: "humanet3 그룹이 <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a>를 받았다",
     },
     {
       date: "2025/02",

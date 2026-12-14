@@ -67,8 +67,8 @@ window.SITE_DATA = {
     },
     {
       date: "2025/06",
-      en: "presented a “(Digital) Public Space and Democracy” workshop at the Long Night of Sciences, MPIB Berlin",
-      ko: "베를린 과학의 밤(Long Night of Sciences)에서 “(Digital) Public Space and Democracy” 워크숍을 진행했다",
+      en: "presented a “(Digital) Public Space and Democracy” workshop at the <a href=\"https://www.mpib-berlin.mpg.de/2110946/lange-nacht-der-wissenschaften-2025\">Long Night of Sciences</a>, MPIB Berlin",
+      ko: "<a href=\"https://www.mpib-berlin.mpg.de/2110946/lange-nacht-der-wissenschaften-2025\">베를린 과학의 밤(Long Night of Sciences)</a>에서 “(Digital) Public Space and Democracy” 워크숍을 진행했다",
     },
     {
       date: "2025/05",

@@ -141,9 +141,9 @@ window.SITE_DATA = {
       ko: "베를린 하르나크 하우스에서 열린 <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a>의 프로그램 위원장을 맡았다",
     },
     {
-      date: "2026",
-      en: "taught the M.Sc. seminar “Machine and Behaviour” at TU Berlin (spring semester)",
-      ko: "베를린 공대에서 석사 세미나 “Machine and Behaviour”를 가르쳤다 (봄 학기)",
+      date: "2026/04",
+      en: "taught the M.Sc. seminar “Machine and Behaviour” at TU Berlin in the summer semester (April–July 2026)",
+      ko: "베를린 공대 2026년 여름 학기(4–7월)에 석사 세미나 “Machine and Behaviour”를 가르쳤다",
     },
     {
       date: "2025/11",

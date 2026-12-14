@@ -77,7 +77,7 @@ window.SITE_DATA = {
       date: "2022/10",
       en: "received EXPERIENCE @ F7 funding (DigiLab, RWTH Aachen) for an interdisciplinary master's thesis",
       ko: "아헨공대 DigiLab의 EXPERIENCE @ F7 지원으로 학제간 석사 논문 연구비를 받았다",
-    ,
+    },
   ],
 
   activities: [

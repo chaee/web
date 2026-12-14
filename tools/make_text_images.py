@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""
+Draw the site's handwritten headings as transparent SVG images.
+
+The fonts (Marong / THE SLOW MIND, all rights reserved) are NOT stored in this
+repo; only the images they produce are. To change or add a heading, edit TEXTS
+below and run, with the fonts from your computer:
+
+    pip install fonttools uharfbuzz
+    python3 tools/make_text_images.py --goodday path/to/mr_goodday_bold.ttf \
+                                      --neat path/to/mr_neat_medium.ttf
+
+Output: img/text/<id>.svg, plus img/text/manifest.json (sizes, used for the
+<img width/height> attributes).
+"""
+import argparse
+import json
+import os
+
+import uharfbuzz as hb
+from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.transformPen import TransformPen
+from fontTools.ttLib import TTFont
+
+INK = "#111"
+
+# id: (font, text, letter-spacing in em)
+TEXTS = {
+    # name — mr_goodday_bold
+    "name-en": ("goodday", "Chaewon Yun", 0.06),
+    "name-ko": ("goodday", "윤채원", 0.06),
+    # page / column titles — mr_neat_medium
+    "news-en": ("neat", "news", 0.2),
+    "news-ko": ("neat", "소식", 0.2),
+    "activities-en": ("neat", "activities", 0.2),
+    "activities-ko": ("neat", "활동", 0.2),
+    "about-en": ("neat", "about", 0.2),
+    "about-ko": ("neat", "소개", 0.2),
+    "cv": ("neat", "cv", 0.2),
+    # section headings — mr_neat_medium
+    "contact-en": ("neat", "contact", 0.04),
+    "contact-ko": ("neat", "연락처", 0.04),
+    "education-en": ("neat", "education", 0.04),
+    "education-ko": ("neat", "학력", 0.04),
+    "publications-en": ("neat", "publications", 0.04),
+    "publications-ko": ("neat", "논문 및 출판", 0.04),
+    "grants-en": ("neat", "grants, awards & funding", 0.04),
+    "grants-ko": ("neat", "연구비 및 수상", 0.04),
+    "experience-en": ("neat", "research & professional experience", 0.04),
+    "experience-ko": ("neat", "연구 및 경력", 0.04),
+    "talks-en": ("neat", "selected invited talks & presentations", 0.04),
+    "talks-ko": ("neat", "초청 강연 및 발표", 0.04),
+    "service-en": ("neat", "peer review, science communication & training", 0.04),
+    "service-ko": ("neat", "심사, 과학 커뮤니케이션 및 교육", 0.04),
+}
+
+
+def shape(font_path, text):
+    blob = hb.Blob.from_file_path(font_path)
+    face = hb.Face(blob)
+    font = hb.Font(face)
+    buf = hb.Buffer()
+    buf.add_str(text)
+    buf.guess_segment_properties()
+    hb.shape(font, buf, {"kern": True, "liga": True})
+    return buf.glyph_infos, buf.glyph_positions
+
+
+def layout(tt, font_path, text, tracking):
+    """Return [(glyphName, x, y)] and total advance, in font units."""
+    upm = tt["head"].unitsPerEm
+    order = tt.getGlyphOrder()
+    infos, positions = shape(font_path, text)
+    x, out = 0, []
+    for i, (info, pos) in enumerate(zip(infos, positions)):
+        out.append((order[info.codepoint], x + pos.x_offset, pos.y_offset))
+        x += pos.x_advance
+        if i < len(infos) - 1:
+            x += tracking * upm
+    return out, x
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--goodday", required=True, help="mr_goodday_bold .ttf")
+    ap.add_argument("--neat", required=True, help="mr_neat_medium .ttf")
+    ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "..", "img", "text"))
+    args = ap.parse_args()
+
+    paths = {"goodday": args.goodday, "neat": args.neat}
+    fonts = {k: TTFont(p) for k, p in paths.items()}
+
+    # lay everything out first, so every image can share one vertical box:
+    # then 1em of image height means the same thing for every heading.
+    laid, ymin, ymax = {}, 0, 0
+    for key, (fk, text, tr) in TEXTS.items():
+        tt = fonts[fk]
+        gs = tt.getGlyphSet()
+        glyphs, adv = layout(tt, paths[fk], text, tr)
+        bp = BoundsPen(gs)
+        for name, gx, gy in glyphs:
+            gs[name].draw(TransformPen(bp, (1, 0, 0, 1, gx, gy)))
+        if bp.bounds:
+            ymin, ymax = min(ymin, bp.bounds[1]), max(ymax, bp.bounds[3])
+        laid[key] = (fk, text, glyphs, adv, bp.bounds)
+
+    pad = 10
+    top, bottom = ymax + pad, ymin - pad          # font units, y up
+    height = top - bottom
+    os.makedirs(args.out, exist_ok=True)
+    manifest = {"_box": {"top": top, "bottom": bottom, "upm": 1000}}
+
+    for key, (fk, text, glyphs, adv, bounds) in laid.items():
+        tt = fonts[fk]
+        gs = tt.getGlyphSet()
+        left = min(0, bounds[0]) - pad if bounds else 0
+        right = max(adv, bounds[2]) + pad if bounds else adv
+        width = right - left
+        pen = SVGPathPen(gs)
+        for name, gx, gy in glyphs:
+            # flip y (SVG y goes down) and move into the viewBox
+            gs[name].draw(TransformPen(pen, (1, 0, 0, -1, gx - left, top - gy)))
+        d = pen.getCommands()
+        svg = (
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width:.0f} {height:.0f}" '
+            f'role="img" aria-label="{text}"><path fill="{INK}" d="{d}"/></svg>\n'
+        )
+        with open(os.path.join(args.out, key + ".svg"), "w") as f:
+            f.write(svg)
+        manifest[key] = {"text": text, "w": round(width), "h": round(height)}
+
+    with open(os.path.join(args.out, "manifest.json"), "w") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=1)
+    print(f"wrote {len(laid)} images; box top={top:.0f} bottom={bottom:.0f} "
+          f"-> CSS height {height/1000:.3f}em, vertical-align {bottom/1000:.3f}em")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,122 @@
+{
+ "_box": {
+  "top": 812,
+  "bottom": -143,
+  "upm": 1000
+ },
+ "name-en": {
+  "text": "Chaewon Yun",
+  "w": 5804,
+  "h": 955
+ },
+ "name-ko": {
+  "text": "윤채원",
+  "w": 2477,
+  "h": 955
+ },
+ "news-en": {
+  "text": "news",
+  "w": 2472,
+  "h": 955
+ },
+ "news-ko": {
+  "text": "소식",
+  "w": 1607,
+  "h": 955
+ },
+ "activities-en": {
+  "text": "activities",
+  "w": 5497,
+  "h": 955
+ },
+ "activities-ko": {
+  "text": "활동",
+  "w": 1656,
+  "h": 955
+ },
+ "about-en": {
+  "text": "about",
+  "w": 3052,
+  "h": 955
+ },
+ "about-ko": {
+  "text": "소개",
+  "w": 1667,
+  "h": 955
+ },
+ "cv": {
+  "text": "cv",
+  "w": 1043,
+  "h": 955
+ },
+ "contact-en": {
+  "text": "contact",
+  "w": 3275,
+  "h": 955
+ },
+ "contact-ko": {
+  "text": "연락처",
+  "w": 2579,
+  "h": 955
+ },
+ "education-en": {
+  "text": "education",
+  "w": 4128,
+  "h": 955
+ },
+ "education-ko": {
+  "text": "학력",
+  "w": 1702,
+  "h": 955
+ },
+ "publications-en": {
+  "text": "publications",
+  "w": 5340,
+  "h": 955
+ },
+ "publications-ko": {
+  "text": "논문 및 출판",
+  "w": 4094,
+  "h": 955
+ },
+ "grants-en": {
+  "text": "grants, awards & funding",
+  "w": 10532,
+  "h": 955
+ },
+ "grants-ko": {
+  "text": "연구비 및 수상",
+  "w": 5106,
+  "h": 955
+ },
+ "experience-en": {
+  "text": "research & professional experience",
+  "w": 14417,
+  "h": 955
+ },
+ "experience-ko": {
+  "text": "연구 및 경력",
+  "w": 4283,
+  "h": 955
+ },
+ "talks-en": {
+  "text": "selected invited talks & presentations",
+  "w": 15917,
+  "h": 955
+ },
+ "talks-ko": {
+  "text": "초청 강연 및 발표",
+  "w": 6140,
+  "h": 955
+ },
+ "service-en": {
+  "text": "peer review, science communication & training",
+  "w": 19167,
+  "h": 955
+ },
+ "service-ko": {
+  "text": "심사, 과학 커뮤니케이션 및 교육",
+  "w": 11872,
+  "h": 955
+ }
+}

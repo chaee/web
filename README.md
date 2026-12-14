@@ -23,3 +23,12 @@ python3 -m http.server
 ```
 
 Then open http://localhost:8000.
+
+## Handwritten headings
+
+The name and headings are transparent SVG images in `img/text/`, drawn from the
+Marong fonts (mr_goodday_bold for the name, mr_neat_medium for headings) so they
+look the same for every visitor. The font files are not in this repo (their
+license doesn't allow redistributing them). To add or change a heading, edit
+`TEXTS` in `tools/make_text_images.py` and run it with the fonts from your
+computer; the usage is at the top of the script.

@@ -210,6 +210,7 @@ window.SITE_DATA = {
     {
       date: "2024/02",
       en: "started writing monthly for the <a href=\"https://ai-ethics.kr/\">AI Ethics Newsletter Korea</a>",
+      post: "2024-02-07-joined-ai-ethics-newsletter",
       ko: "<a href=\"https://ai-ethics.kr/\">AI 윤리 레터</a>에 매달 글을 쓰기 시작했다",
     },
     {

@@ -128,6 +128,26 @@
   render("news-list", data.news);
   render("activities-list", data.activities);
 
+  // ---------- show the latest 5; the hand-drawn + shows the rest (and × hides them again) ----------
+  var LATEST = 5;
+  ["news-list", "activities-list"].forEach(function (id) {
+    var ul = document.getElementById(id);
+    if (!ul) return;
+    var items = ul.children;
+    for (var i = LATEST; i < items.length; i++) items[i].classList.add("extra");
+    var buttons = document.querySelectorAll('.more-toggle[data-list="' + id + '"]');
+    buttons.forEach(function (btn) {
+      if (items.length > LATEST) btn.hidden = false;
+      btn.addEventListener("click", function () {
+        var open = ul.classList.toggle("expanded");
+        buttons.forEach(function (b) {
+          b.setAttribute("aria-expanded", open ? "true" : "false");
+          b.setAttribute("aria-label", open ? "show fewer" : "show all");
+        });
+      });
+    });
+  });
+
   // ---------- cv page: short / long switch ----------
   var panels = document.querySelectorAll("[data-cv-panel]");
   if (panels.length) {

@@ -146,6 +146,27 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   font-size: clamp(2rem, 3vw, 3rem);
 }
 
+/* ---------- + next to news / activities: show the rest of the list ---------- */
+.section-title { position: relative; }
+.more-toggle {
+  position: absolute;
+  right: clamp(1rem, 2.5vw, 3rem);
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  padding: 0.15em;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-size: 0.85em;
+}
+.more-toggle .icon { transition: transform 0.2s ease; }
+.more-toggle:hover .icon { transform: scale(1.12); }
+.more-toggle[aria-expanded="true"] .icon { transform: rotate(45deg); }          /* + turns into × */
+.more-toggle[aria-expanded="true"]:hover .icon { transform: rotate(45deg) scale(1.12); }
+.more-toggle:focus-visible { outline: 1.5px solid var(--ink); outline-offset: 2px; }
+.entries:not(.expanded) li.extra { display: none; }
+
 /* ---------- body ---------- */
 .content { flex: 1; align-items: start; }
 .col { padding: 1.75rem clamp(1rem, 2.5vw, 3rem) 4rem; }
@@ -202,6 +223,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   -webkit-mask: var(--icon) center / contain no-repeat;
           mask: var(--icon) center / contain no-repeat;
 }
+.icon-plus { --icon: url("img/icons/plus.svg"); width: 0.9em; height: 0.9em; }
 .icon-blob-1, .icon-blob-2, .icon-blob-3, .icon-blob-4 { width: 1.1em; height: 0.9em; }
 .icon-blob-1 { --icon: url("img/icons/blob-1.svg"); }
 .icon-blob-2 { --icon: url("img/icons/blob-2.svg"); }

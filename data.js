@@ -137,7 +137,7 @@ window.SITE_DATA = {
     },
     {
       date: "2026/05",
-      en: "program chair of the <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a> at Harnack House, Berlin",
+      en: "served as program chair of the <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a> at Harnack House, Berlin",
       ko: "베를린 하르나크 하우스에서 열린 <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a>의 프로그램 위원장을 맡았다",
     },
     {

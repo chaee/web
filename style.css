@@ -216,3 +216,4 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   .cv-list dt { font-size: 0.9em; opacity: 0.75; }
 }
 .mobile-title { display: none; }
+.cv-pubs a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }

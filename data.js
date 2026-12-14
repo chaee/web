@@ -23,8 +23,8 @@ window.SITE_DATA = {
     },
     {
       date: "2026/11/05",
-      en: "organised the workshop “Editable World – Law, Policy, and Governance in ‘Phygital Realities’” in Munich",
-      ko: "뮌헨에서 워크숍 “Editable World – Law, Policy, and Governance in ‘Phygital Realities’”를 기획했다",
+      en: "organised the workshop “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2026\">Editable World – Law, Policy, and Governance in ‘Phygital Realities’</a>” in Munich",
+      ko: "뮌헨에서 워크숍 “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2026\">Editable World – Law, Policy, and Governance in ‘Phygital Realities’</a>”를 기획했다",
     },
     {
       date: "2026/11",
@@ -73,8 +73,8 @@ window.SITE_DATA = {
     },
     {
       date: "2025/02/13",
-      en: "organised the workshop “Re-imagining Digital Public Spaces for Democracy” at MPIB Berlin",
-      ko: "막스 플랑크 인간발달연구소에서 워크숍 “Re-imagining Digital Public Spaces for Democracy”를 기획했다",
+      en: "organised the workshop “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2025\">Re-imagining Digital Public Spaces for Democracy</a>” at MPIB Berlin",
+      ko: "막스 플랑크 인간발달연구소에서 워크숍 “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2025\">Re-imagining Digital Public Spaces for Democracy</a>”를 기획했다",
     },
     {
       date: "2025/01",

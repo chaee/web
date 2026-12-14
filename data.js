@@ -14,23 +14,23 @@ window.SITE_DATA = {
     },
     {
       date: "2026/10",
-      en: "contributed to the book <em>Mapping Critical AI Issues</em> by the AI Ethics Newsletter Korea (Dongnyeok Publishing, in press)",
-      ko: "AI 윤리 레터의 책 <em>Mapping Critical AI Issues</em>(동녘, 출간 예정)에 참여했다",
+      en: "started writing a book with AI Ethics Newsletter colleagues with Dongnyeok Publishing",
+      ko: "AI 윤리 레터 동료들과 함께 동녘 출판사에서 책을 쓰기 시작했다",
+    },
+    {
+      date: "2026/09/30",
+      en: "the <a href=\"https://www.ifbhh.de/die-ifb-hamburg/presse/archiv/foerderung-fuer-soziale-innovationen-das-sind-die-neuen-updatehamburg-projekte-2026-14690\">MERA project</a> was selected for #UpdateHamburg 2026 funding by IFB Hamburg (co-applicant; starts January 2027)",
+      ko: "<a href=\"https://www.ifbhh.de/die-ifb-hamburg/presse/archiv/foerderung-fuer-soziale-innovationen-das-sind-die-neuen-updatehamburg-projekte-2026-14690\">MERA 프로젝트</a>가 IFB 함부르크의 #UpdateHamburg 2026 지원 사업에 선정되었다 (공동 신청; 2027년 1월 시작)",
+    },
+    {
+      date: "2026/07",
+      en: "“Hybrid Clinician-in-the-Loop Monitoring System for LLM Conversational Agents” was accepted at ACM Transactions on Intelligent Systems and Technology (<a href=\"https://dl.acm.org/doi/10.1145/3838183\">doi</a>)",
+      ko: "“Hybrid Clinician-in-the-Loop Monitoring System for LLM Conversational Agents” 논문이 ACM Transactions on Intelligent Systems and Technology에 게재 승인되었다 (<a href=\"https://dl.acm.org/doi/10.1145/3838183\">doi</a>)",
     },
     {
       date: "2026/01",
       en: "Elderbot was featured in the “Future of Medicine” issue of <a href=\"https://www.mpg.de/26266092/MPF_2026_1\">MaxPlanckForschung</a>",
       ko: "Elderbot이 막스 플랑크 연구 잡지 <a href=\"https://www.mpg.de/26266092/MPF_2026_1\">MaxPlanckForschung</a> “Future of Medicine” 호에 소개되었다",
-    },
-    {
-      date: "2026",
-      en: "the <a href=\"https://www.ifbhh.de/die-ifb-hamburg/presse/archiv/foerderung-fuer-soziale-innovationen-das-sind-die-neuen-updatehamburg-projekte-2026-14690\">MERA project</a> was selected for #UpdateHamburg 2026 funding by IFB Hamburg (co-applicant; starts January 2027)",
-      ko: "<a href=\"https://www.ifbhh.de/die-ifb-hamburg/presse/archiv/foerderung-fuer-soziale-innovationen-das-sind-die-neuen-updatehamburg-projekte-2026-14690\">MERA 프로젝트</a>가 IFB 함부르크의 #UpdateHamburg 2026 지원 사업에 선정되었다 (공동 신청; 2027년 1월 시작)",
-    },
-    {
-      date: "2026",
-      en: "“Hybrid Clinician-in-the-Loop Monitoring System for LLM Conversational Agents” was accepted at ACM Transactions on Intelligent Systems and Technology (<a href=\"https://dl.acm.org/doi/10.1145/3838183\">doi</a>)",
-      ko: "“Hybrid Clinician-in-the-Loop Monitoring System for LLM Conversational Agents” 논문이 ACM Transactions on Intelligent Systems and Technology에 게재 승인되었다 (<a href=\"https://dl.acm.org/doi/10.1145/3838183\">doi</a>)",
     },
     {
       date: "2025/11",

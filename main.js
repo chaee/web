@@ -54,4 +54,25 @@
   var data = window.SITE_DATA || {};
   render("news-list", data.news);
   render("activities-list", data.activities);
+
+  // ---------- cv page: short (HTML) / long (PDF) switch ----------
+  var panels = document.querySelectorAll("[data-cv-panel]");
+  if (panels.length) {
+    var showCv = function () {
+      var which = location.hash === "#long" ? "long" : "short";
+      panels.forEach(function (p) {
+        var on = p.getAttribute("data-cv-panel") === which;
+        p.hidden = !on;
+        // load the PDF only when the long cv is first opened
+        var frame = on && p.querySelector("iframe[data-src]");
+        if (frame && !frame.getAttribute("src")) frame.setAttribute("src", frame.getAttribute("data-src"));
+      });
+      document.querySelectorAll("[data-cv]").forEach(function (a) {
+        if (a.getAttribute("data-cv") === which) a.setAttribute("aria-current", "true");
+        else a.removeAttribute("aria-current");
+      });
+    };
+    window.addEventListener("hashchange", showCv);
+    showCv();
+  }
 })();

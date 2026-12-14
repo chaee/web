@@ -87,18 +87,18 @@ window.SITE_DATA = {
     },
     {
       date: "2024/06",
-      en: "presented “It is not about bias but discrimination” at the European Workshop on Algorithmic Fairness, Mainz",
-      ko: "마인츠 유럽 알고리즘 공정성 워크숍(EWAF)에서 “It is not about bias but discrimination”을 발표했다",
+      en: "presented “It is not about bias but discrimination” at the European Workshop on Algorithmic Fairness, Mainz (<a href=\"https://docs.google.com/presentation/d/1UkXSsvedhNqRcHvyKkMuxc0lVrvh-8eCx60Quc9xYTk/edit?usp=sharing\">poster</a>, <a href=\"https://docs.google.com/presentation/d/19LjweSRtdd5ey6IStmo3G8r82wd-agD7eaxiGGTlBrg/edit?usp=sharing\">slides</a>)",
+      ko: "마인츠 유럽 알고리즘 공정성 워크숍(EWAF)에서 “It is not about bias but discrimination”을 발표했다 (<a href=\"https://docs.google.com/presentation/d/1UkXSsvedhNqRcHvyKkMuxc0lVrvh-8eCx60Quc9xYTk/edit?usp=sharing\">포스터</a>, <a href=\"https://docs.google.com/presentation/d/19LjweSRtdd5ey6IStmo3G8r82wd-agD7eaxiGGTlBrg/edit?usp=sharing\">발표 자료</a>)",
     },
     {
       date: "2024/05",
-      en: "presented “K-Datasets: The More The Merrier?” at the ICLR 2024 Global AI Cultures Workshop, Vienna",
-      ko: "빈에서 열린 ICLR 2024 Global AI Cultures 워크숍에서 “K-Datasets: The More The Merrier?”를 발표했다",
+      en: "presented “<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>” at the ICLR 2024 Global AI Cultures Workshop, Vienna",
+      ko: "빈에서 열린 ICLR 2024 Global AI Cultures 워크숍에서 “<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>”를 발표했다",
     },
     {
       date: "2024/04",
-      en: "presented my master's thesis at the Max Planck Law Tech Society Graduate Student Symposium",
-      ko: "Max Planck Law Tech Society 대학원생 심포지엄에서 석사 논문을 발표했다",
+      en: "presented my master's thesis at the Max Planck Law Tech Society Graduate Student Symposium (<a href=\"https://docs.google.com/presentation/d/1EJCxsT43TFI96bso7powf23iV9CKC3BRW2HC9HET2HA/edit?usp=sharing\">slides</a>)",
+      ko: "Max Planck Law Tech Society 대학원생 심포지엄에서 석사 논문을 발표했다 (<a href=\"https://docs.google.com/presentation/d/1EJCxsT43TFI96bso7powf23iV9CKC3BRW2HC9HET2HA/edit?usp=sharing\">발표 자료</a>)",
     },
     {
       date: "2024/02",

@@ -125,12 +125,12 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 }
 .entries li {
   display: grid;
-  grid-template-columns: max-content 1fr;
+  grid-template-columns: 5.6em 1fr;   /* fixed so every text starts in one column */
   column-gap: clamp(1rem, 3vw, 3rem);
   margin-bottom: 0.9rem;
 }
 .entries time { font-variant-numeric: tabular-nums; white-space: nowrap; }
-.entries .text { text-align: center; }
+.entries .text { text-align: left; }
 .entries .text a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .empty { opacity: 0.55; font-style: italic; text-align: center; }
 
@@ -146,6 +146,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 }
 .prose h3:first-child { margin-top: 0; }
 .prose ul { padding-left: 1.2rem; }
+.prose a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .todo { opacity: 0.6; font-style: italic; }
 
 /* ---------- cv page ---------- */
@@ -206,7 +207,6 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
     display: block !important;
     margin: 1.5rem 0 1rem;
   }
-  .entries .text { text-align: left; }
   .sidebar { padding-top: 1.5rem !important; }
   .cv-switch { display: flex; justify-content: center; align-items: baseline; gap: 1.25rem; flex-wrap: wrap; margin-top: 0.5rem; }
   .cv-switch .cv-download { margin-top: 0; }

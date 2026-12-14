@@ -180,14 +180,16 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 .cv-pubs li { margin-bottom: 0.7rem; }
 .cv p { margin: 0 0 0.8rem; }
 
-.cv-pdf iframe {
+.pdf-pages { max-width: 50rem; }
+.pdf-pages canvas {
   display: block;
   width: 100%;
-  height: calc(100vh - 3rem);
-  min-height: 32rem;
-  border: 1.3px solid var(--line);
+  height: auto;
+  margin-bottom: 1rem;
   background: #fff;
+  border: 1.3px solid var(--line);
 }
+.pdf-status { font-style: italic; opacity: 0.7; }
 .cv-pdf-fallback { font-size: 0.95rem; margin: 0.75rem 0 0; }
 .cv-pdf-fallback a { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -212,6 +214,5 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   .cv-list { grid-template-columns: 1fr; row-gap: 0.15rem; }
   .cv-list dd { margin-bottom: 0.8rem; }
   .cv-list dt { font-size: 0.9em; opacity: 0.75; }
-  .cv-pdf iframe { height: 75vh; min-height: 0; }
 }
 .mobile-title { display: none; }

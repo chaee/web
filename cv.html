@@ -42,7 +42,7 @@
           <a href="mailto:yun@mpib-berlin.mpg.de">yun@mpib-berlin.mpg.de</a>
           <span aria-hidden="true">·</span>
           <a href="https://orcid.org/0009-0003-4122-4596">ORCID 0009-0003-4122-4596</a>
-          <br><span lang="en">Updated August 2026</span><span lang="ko">2026년 8월 기준</span>
+          <br><span lang="en">Updated December 2026</span><span lang="ko">2026년 12월 기준</span>
         </p>
 
         <h3><span lang="en">education</span><span lang="ko">학력</span></h3>
@@ -126,7 +126,9 @@
 
       <!-- ================= LONG CV (compiled PDF) ================= -->
       <article class="cv-pdf" id="cv-long" data-cv-panel="long" hidden>
-        <iframe data-src="cv/yun_cv_long.pdf#view=FitH" title="Long CV (PDF)"></iframe>
+        <div class="pdf-pages" data-pdf="cv/yun_cv_long.pdf" aria-label="Long CV">
+          <p class="pdf-status"><span lang="en">loading…</span><span lang="ko">불러오는 중…</span></p>
+        </div>
         <p class="cv-pdf-fallback">
           <span lang="en">PDF not showing?</span><span lang="ko">PDF가 보이지 않나요?</span>
           <a href="cv/yun_cv_long.pdf" target="_blank" rel="noopener"><span lang="en">Open it in a new tab ↗</span><span lang="ko">새 탭에서 열기 ↗</span></a>
@@ -135,6 +137,7 @@
     </div>
   </main>
 </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
 <script src="main.js"></script>
 </body>
 </html>

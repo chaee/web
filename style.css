@@ -252,6 +252,19 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 .post-body hr { border: 0; border-top: 1.3px solid var(--line); margin: 1.5em 0; }
 .post-body .footnotes { font-size: 0.8em; margin-top: 2em; }
 
+/* ---------- legal pages + footer links ---------- */
+.legal { font-size: clamp(0.95rem, 1.2vw, 1.1rem); }
+.legal h3 { font-family: inherit; font-size: 1em; font-weight: 700; letter-spacing: 0; margin: 1.6rem 0 0.4rem; }
+.legal a { overflow-wrap: anywhere; }
+.site-footer p {
+  margin: 0;
+  padding: 0 clamp(1rem, 2.5vw, 3rem) 1.5rem;
+  font-size: 0.85rem;
+  text-align: right;
+  opacity: 0.75;
+}
+.site-footer a:hover { opacity: 1; }
+
 /* ---------- cv page ---------- */
 .sidebar { text-align: center; }
 .cv-switch {
@@ -317,6 +330,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   .cv-list dd { margin-bottom: 0.8rem; }
   .cv-list dt { font-size: 0.9em; opacity: 0.75; }
   .about-photo { width: 60%; margin-top: 1.25rem; }
+  .site-footer p { text-align: center; padding: 1rem 16px 1.5rem; }
   .post-titles { display: grid !important; row-gap: 0.75rem; padding: 1.25rem 0 1.5rem; }
   .post-titles .hline.wiggle { display: none; }
   .post-nav { justify-content: center; gap: 2rem; padding: 0 16px; }

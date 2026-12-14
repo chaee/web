@@ -84,6 +84,26 @@
   "w": 11513,
   "h": 965
  },
+ "impressum-en": {
+  "text": "impressum",
+  "w": 5820,
+  "h": 965
+ },
+ "impressum-ko": {
+  "text": "법적 고지",
+  "w": 4053,
+  "h": 965
+ },
+ "privacy-en": {
+  "text": "privacy",
+  "w": 4060,
+  "h": 965
+ },
+ "privacy-ko": {
+  "text": "개인정보 처리방침",
+  "w": 8039,
+  "h": 965
+ },
  "peerpubs-ko": {
   "text": "동료 심사 논문",
   "w": 4908,

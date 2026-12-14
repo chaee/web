@@ -35,7 +35,7 @@ like this.
 
 - A link: [Max Planck Institute for Human Development](https://www.mpib-berlin.mpg.de/)
 - A link to another post on this site (same folder): [The time has come](2026-12-14-the-time-has-come.html)
-- A link to another page on this site: [my CV](../cv.html), [about](../about.html)
+- A link to another page on this site: [my CV](../cv.html), [about](../), [news](../news.html)
 - A link that opens in a new tab: [ravelry](https://www.ravelry.com/){:target="_blank"}
 - A bare address shown as is: <https://ai-ethics.kr/>
 - An email link: <yun@mpib-berlin.mpg.de>

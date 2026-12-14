@@ -18,7 +18,8 @@
   <header class="row header">
     <h1 class="name"><a href="./"><img class="txt" lang="en" src="img/text/name-en.svg" alt="Chaewon Yun" width="556" height="96"><img class="txt" lang="ko" src="img/text/name-ko.svg" alt="윤채원" width="231" height="96"></a></h1>
     <nav class="nav">
-      <a href="about.html"><span lang="en">about</span><span lang="ko">소개</span></a>
+      <a href="./" aria-current="page"><span lang="en">about</span><span lang="ko">소개</span></a>
+      <a href="news.html"><span lang="en">news</span><span lang="ko">근황</span></a>
       <a href="cv.html">cv</a>
       <button class="lang-toggle" type="button">en/ko</button>
       <button class="theme-toggle" type="button" aria-label="Change background color" title="Change background color"><span class="dot"></span></button>
@@ -26,30 +27,39 @@
     <svg class="hline" viewBox="0 0 1000 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4.6 C 200 4.9, 420 5.3, 620 5.6 S 900 6.2, 1000 6.4"/></svg>
   </header>
 
-  <div class="row titles">
-    <h2 class="section-title"><img class="txt" lang="en" src="img/text/news-en.svg" alt="news" width="247" height="96"><img class="txt" lang="ko" src="img/text/news-ko.svg" alt="소식" width="161" height="96"></h2>
-    <h2 class="section-title"><img class="txt" lang="en" src="img/text/activities-en.svg" alt="activities" width="550" height="96"><img class="txt" lang="ko" src="img/text/activities-ko.svg" alt="활동" width="166" height="96"></h2>
-    <svg class="hline wiggle" viewBox="0 400 2000 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 435 C8 434.8 33 434.8 50 434 C67 433.2 83 430.8 100 430 C117 429.2 133 429.7 150 429 C167 428.3 183 426.7 200 426 C217 425.3 233 425.0 250 425 C267 425.0 283 426.0 300 426 C317 426.0 333 425.8 350 425 C367 424.2 383 422.2 400 421 C417 419.8 433 418.5 450 418 C467 417.5 483 417.8 500 418 C517 418.2 533 418.7 550 419 C567 419.3 583 419.7 600 420 C617 420.3 633 420.8 650 421 C667 421.2 683 420.7 700 421 C717 421.3 725 422.8 750 423 C775 423.2 825 422.2 850 422 C875 421.8 883 422.0 900 422 C917 422.0 933 421.7 950 422 C967 422.3 983 423.7 1000 424 C1017 424.3 1033 424.0 1050 424 C1067 424.0 1083 424.0 1100 424 C1117 424.0 1133 423.8 1150 424 C1167 424.2 1183 424.7 1200 425 C1217 425.3 1233 425.8 1250 426 C1267 426.2 1283 425.8 1300 426 C1317 426.2 1333 426.8 1350 427 C1367 427.2 1383 427.0 1400 427 C1417 427.0 1433 427.2 1450 427 C1467 426.8 1483 426.3 1500 426 C1517 425.7 1533 425.5 1550 425 C1567 424.5 1583 423.7 1600 423 C1617 422.3 1633 421.8 1650 421 C1667 420.2 1683 419.2 1700 418 C1717 416.8 1733 415.0 1750 414 C1767 413.0 1783 412.3 1800 412 C1817 411.7 1833 411.8 1850 412 C1867 412.2 1883 412.2 1900 413 C1917 413.8 1933 415.7 1950 417 C1967 418.3 1992 420.3 2000 421"/></svg>
-  </div>
-
   <main class="row content">
-    <section class="col" aria-labelledby="news-m">
-      <h2 class="section-title mobile-title" id="news-m"><img class="txt" lang="en" src="img/text/news-en.svg" alt="news" width="247" height="96"><img class="txt" lang="ko" src="img/text/news-ko.svg" alt="소식" width="161" height="96"></h2>
-      <ul class="entries" id="news-list"></ul>
-      <button class="more-toggle" type="button" data-list="news-list" aria-controls="news-list" aria-expanded="false" aria-label="show all" hidden><span class="icon icon-plus"></span></button>
-    </section>
-    <section class="col" aria-labelledby="act-m">
-      <h2 class="section-title mobile-title" id="act-m"><img class="txt" lang="en" src="img/text/activities-en.svg" alt="activities" width="550" height="96"><img class="txt" lang="ko" src="img/text/activities-ko.svg" alt="활동" width="166" height="96"></h2>
-      <ul class="entries" id="activities-list"></ul>
-      <button class="more-toggle" type="button" data-list="activities-list" aria-controls="activities-list" aria-expanded="false" aria-label="show all" hidden><span class="icon icon-plus"></span></button>
-    </section>
+    <div class="col">
+      <h2 class="section-title"><img class="txt" lang="en" src="img/text/about-en.svg" alt="about" width="305" height="96"><img class="txt" lang="ko" src="img/text/about-ko.svg" alt="소개" width="167" height="96"></h2>
+      <!-- random first photo from about-carousel/; each click shows the next by file name (see about-carousel.json) -->
+      <figure class="about-photo" hidden><img alt=""><figcaption></figcaption></figure>
+    </div>
+    <div class="col prose">
+      <p lang="en">I am a predoctoral fellow (PhD candidate) at the <a href="https://www.mpib-berlin.mpg.de/chm">Center for Humans and Machines</a> and the <a href="https://humanet3.mpg.de/">humanet3</a> group at the Max Planck Institute for Human Development in Berlin. In my dissertation, <em>Computing Human-Centered AI: Empirical Investigations</em>, I work on multiple interdisciplinary projects: (1) conducting a RCT to investigate impact of conversational AI on older adults, (2) narrative analysis of EU AI regulations, and (3) behavioural lab experiment to study relationship between explainable AI, trust, and learning.</p>
+      <p lang="ko">베를린 막스 플랑크 인간발달연구소의 <a href="https://www.mpib-berlin.mpg.de/chm">Center for Humans and Machines</a>와 <a href="https://humanet3.mpg.de/">humanet3</a> 그룹에서 박사 과정(predoctoral fellow)을 밟고 있습니다. 박사 논문 <em>Computing Human-Centered AI: Empirical Investigations</em>을 쓰면서 여러 학제간 연구를 수행하고 있습니다. 주요하게는 (1) 대화형 AI 시스템의 영향을 연구하는 무작위 대조 시험, (2) 자연어 처리를 이용한 유럽 연합의 AI 규제 내러티브 분석, 그리고 (3) 설명 가능한 AI와 신뢰, 학습의 관계를 탐구하는 행동 과학 실험을 설계, 개발하고 있습니다.</p>
+
+      <p lang="en">Before my PhD, I studied political science and diplomacy at Yonsei University and computational social systems, with a major in the ethics of human–technology relations, at RWTH Aachen University. I also spent four years as a software engineer at Samsung Electronics, building natural-language classifiers for the voice assistant Bixby.</p>
+      <p lang="ko">박사 과정 이전에는 연세대학교에서 정치외교학을, 아헨공과대학교(RWTH Aachen University)에서 인간-기술 관계 윤리를 전공으로 전산사회과학(Computational Social Systems)을 공부했습니다. 삼성전자 무선사업부에서 4년간 소프트웨어 엔지니어로 일하며 음성 비서 빅스비의 자연어 분류기를 개발했습니다.</p>
+
+      <p lang="en">I have been contributing monthly to the <a href="https://ai-ethics.kr/">AI Ethics Newsletter Korea</a>, but currently taking a break to focus on my dissertation.</p>
+      <p lang="ko">2024년부터 <a href="https://ai-ethics.kr/">AI 윤리 레터</a>를 함께해왔으나, 현재는 학위 논문에 집중하기 위해 잠시 쉬고 있습니다.</p>
+
+      <p lang="en">Besides reading and writing science, I am an avid <a href="https://www.ravelry.com/projects/fox-the-knitter?set=&page=&search=&sort=status&view=thumbnail">knitter</a>. I started an open-source project knitting wiki yet forgot to pay heroku bills and it went dormant since. </p>
+      <p lang="ko">연구하지 않는 날에는 주로 뜨개를 하는 <a href="https://www.ravelry.com/projects/fox-the-knitter?set=&page=&search=&sort=status&view=thumbnail">뜨개인</a>입니다. 한국어로 된 뜨개 지식을 모으는 오픈 소스 프로젝트 뜨개 위키를 시작하였으나 히로쿠 비용 내는 것을 깜빡하여 뜨개 위키는 겨울잠에 빠져들고 말았습니다.</p>
+
+      <h3><img class="txt" lang="en" src="img/text/contact-en.svg" alt="contact" width="328" height="96"><img class="txt" lang="ko" src="img/text/contact-ko.svg" alt="연락처" width="258" height="96"></h3>
+      <ul>
+        <li><a href="mailto:yun@mpib-berlin.mpg.de">yun@mpib-berlin.mpg.de</a> / <a href="mailto:chaee.yun@outlook.com">chaee.yun@outlook.com</a></li>
+        <li><a href="https://orcid.org/0009-0003-4122-4596">ORCID 0009-0003-4122-4596</a></li>
+        <li><a href="https://www.linkedin.com/in/chaewon-yun-124506102/">LinkedIn</a></li>
+        <li><a href="https://github.com/chaee">github.com/chaee</a></li>
+      </ul>
+    </div>
   </main>
   <footer class="row site-footer">
     <div></div>
     <p><a href="impressum.html"><span lang="en">impressum</span><span lang="ko">법적 고지</span></a> · <a href="privacy.html"><span lang="en">privacy</span><span lang="ko">개인정보 처리방침</span></a></p>
   </footer>
 </div>
-<script src="data.js"></script>
 <script src="main.js"></script>
 </body>
 </html>

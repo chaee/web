@@ -6,8 +6,8 @@ A static site with no build step, hosted on GitHub Pages.
 
 | What | Where |
 | --- | --- |
-| News and activities on the front page | `data.js` (newest first; each entry has `date`, `en`, `ko`) |
-| About text | `about.html` |
+| News and activities (news page) | `data.js` (newest first; each entry has `date`, `en`, `ko`) |
+| About text (the landing page) | `index.html` |
 | Short CV (default on the cv page) | `cv.html`, the `#cv-short` section |
 | Long CV ("long cv" in the sidebar) | `cv.html`, the `#cv-long` section |
 | Downloadable PDF | `cv/yun_cv_long.pdf`, compiled from `cv/yun_cv_long.tex`. After editing the `.tex`, recompile and replace the PDF, keeping the same name. |

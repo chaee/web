@@ -1,5 +1,5 @@
 // ------------------------------------------------------------------
-// Edit this file to update the front page.
+// Edit this file to update the news page (news.html).
 // Newest entries first. Each entry has a date plus English and Korean text.
 // Dates: YYYY/MM/DD, or YYYY/MM when the day isn't known.
 // Text may contain simple HTML, e.g. <a href="...">link</a>.

@@ -144,8 +144,8 @@ window.SITE_DATA = {
     },
     {
       date: "2025/07",
-      en: "attended the EASP Summer School 2025 at the University of Kent, Canterbury",
-      ko: "캔터베리 켄트 대학교에서 열린 유럽사회심리학회(EASP) 여름학교 2025에 참가했다 (켄트, 영국)",
+      en: "attended the <a href=\"https://www.easp.eu/news/itm/easp_summer_school_2025_report-2125.html\">EASP Summer School 2025</a> at the University of Kent, Canterbury",
+      ko: "캔터베리 켄트 대학교에서 열린 <a href=\"https://www.easp.eu/news/itm/easp_summer_school_2025_report-2125.html\">유럽사회심리학회(EASP) 여름학교 2025</a>에 참가했다 (켄트, 영국)",
     },
     {
       date: "2025/06",

@@ -9,14 +9,9 @@
 window.SITE_DATA = {
   news: [
     {
-      date: "2027",
+      date: "2027/08",
       en: "the humanet3 group was extended by the Max Planck Society for 2027–2028",
       ko: "humanet3 그룹이 막스 플랑크 소사이어티로부터 2027–2028년 연장 지원을 받았다",
-    },
-    {
-      date: "2026/10",
-      en: "started writing a book with AI Ethics Newsletter colleagues with Dongnyeok Publishing",
-      ko: "AI 윤리 레터 동료들과 함께 동녘 출판사에서 <AI 쟁점 지도 (가제)> 책을 쓰기 시작했다",
     },
     {
       date: "2026/09/30",
@@ -32,6 +27,11 @@ window.SITE_DATA = {
       date: "2026/01",
       en: "Elderbot was featured in the “Future of Medicine” issue of <a href=\"https://www.mpg.de/26266092/MPF_2026_1\">MaxPlanckForschung</a>",
       ko: "Elderbot이 막스 플랑크 연구 잡지 <a href=\"https://www.mpg.de/26266092/MPF_2026_1\">MaxPlanckForschung</a> “Future of Medicine” 호에 소개되었다",
+    },
+    {
+      date: "2025/12",
+      en: "started writing a book with AI Ethics Newsletter colleagues with Dongnyeok Publishing",
+      ko: "AI 윤리 레터 동료들과 함께 동녘 출판사에서 <AI 쟁점 지도 (가제)> 책을 쓰기 시작했다",
     },
     {
       date: "2025/11",
@@ -77,7 +77,7 @@ window.SITE_DATA = {
       date: "2022/10",
       en: "received EXPERIENCE @ F7 funding (DigiLab, RWTH Aachen) for an interdisciplinary master's thesis",
       ko: "아헨공대 DigiLab의 EXPERIENCE @ F7 지원으로 학제간 석사 논문 연구비를 받았다",
-    }
+    ,
   ],
 
   activities: [

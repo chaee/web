@@ -28,8 +28,8 @@ window.SITE_DATA = {
     },
     {
       date: "2026/11",
-      en: "gave a talk at Prof. Stefan Schmid's group at TU Berlin: “How do we know what AI does to people? RCTs and online experiments with AI”",
-      ko: "베를린 공대 Stefan Schmid 교수 연구실에서 “How do we know what AI does to people? RCTs and online experiments with AI” 발표를 했다",
+      en: "gave a talk at Prof. Stefan Schmid's group at TU Berlin: “How do we know what AI does to people? RCTs and online experiments with AI” (<a href=\"https://docs.google.com/presentation/d/1blByjs8HryhxS7LJ7Rr8P9t4NuwxtoVHYo9Wnw6K7xU/edit?usp=sharing\">slides</a>)",
+      ko: "베를린 공대 Stefan Schmid 교수 연구실에서 “How do we know what AI does to people? RCTs and online experiments with AI” 발표를 했다 (<a href=\"https://docs.google.com/presentation/d/1blByjs8HryhxS7LJ7Rr8P9t4NuwxtoVHYo9Wnw6K7xU/edit?usp=sharing\">발표 자료</a>)",
     },
     {
       date: "2026/05/07",
@@ -38,8 +38,8 @@ window.SITE_DATA = {
     },
     {
       date: "2026/05",
-      en: "program chair of the Machine + Behaviour Conference 2026 at Harnack House, Berlin",
-      ko: "베를린 하르나크 하우스에서 열린 Machine + Behaviour Conference 2026의 프로그램 위원장을 맡았다",
+      en: "program chair of the <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a> at Harnack House, Berlin",
+      ko: "베를린 하르나크 하우스에서 열린 <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a>의 프로그램 위원장을 맡았다",
     },
     {
       date: "2026/01",

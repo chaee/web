@@ -45,6 +45,8 @@ TEXTS = {
     "education-ko": ("medium", "학력", 0.04),
     "publications-en": ("medium", "publications", 0.04),
     "publications-ko": ("medium", "논문 및 출판", 0.04),
+    "peerpubs-en": ("medium", "peer-reviewed publications", 0.04),
+    "peerpubs-ko": ("medium", "동료 심사 논문", 0.04),
     "grants-en": ("medium", "grants, awards & funding", 0.04),
     "grants-ko": ("medium", "연구비 및 수상", 0.04),
     "experience-en": ("medium", "research & professional experience", 0.04),

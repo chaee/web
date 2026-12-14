@@ -79,6 +79,16 @@
   "w": 4094,
   "h": 965
  },
+ "peerpubs-en": {
+  "text": "peer-reviewed publications",
+  "w": 11513,
+  "h": 965
+ },
+ "peerpubs-ko": {
+  "text": "동료 심사 논문",
+  "w": 4908,
+  "h": 965
+ },
  "grants-en": {
   "text": "grants, awards & funding",
   "w": 10532,

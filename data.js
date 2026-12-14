@@ -16,7 +16,7 @@ window.SITE_DATA = {
     {
       date: "2026/10",
       en: "started writing a book with AI Ethics Newsletter colleagues with Dongnyeok Publishing",
-      ko: "AI 윤리 레터 동료들과 함께 동녘 출판사에서 책을 쓰기 시작했다",
+      ko: "AI 윤리 레터 동료들과 함께 동녘 출판사에서 <AI 쟁점 지도 (가제)> 책을 쓰기 시작했다",
     },
     {
       date: "2026/09/30",
@@ -41,7 +41,7 @@ window.SITE_DATA = {
     {
       date: "2025/06",
       en: "the humanet3 group won the <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a>",
-      ko: "humanet3 그룹이 <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a>를 받았다",
+      ko: "내가 지원한 humanet3 그룹이 <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">최고의 연구 환경상</a>를 받았다",
     },
     {
       date: "2025/02",
@@ -61,7 +61,7 @@ window.SITE_DATA = {
     {
       date: "2025",
       en: "published the research agenda “humanet3: The third attempt at a human-centered internet” with the humanet3 group (<a href=\"https://doi.org/10.2139/ssrn.5520438\">doi</a>)",
-      ko: "humanet3 그룹과 함께 연구 의제 “humanet3: The third attempt at a human-centered internet”을 발표했다 (<a href=\"https://doi.org/10.2139/ssrn.5520438\">doi</a>)",
+      ko: "humanet3 그룹 동료들과 연구 의제 “humanet3: The third attempt at a human-centered internet”을 발표했다 (<a href=\"https://doi.org/10.2139/ssrn.5520438\">doi</a>)",
     },
     {
       date: "2024/11",
@@ -71,7 +71,7 @@ window.SITE_DATA = {
     {
       date: "2024/02",
       en: "“<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>” was accepted at the ICLR 2024 Global AI Cultures Workshop",
-      ko: "“<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>” 논문이 ICLR 2024 Global AI Cultures 워크숍에 채택되었다",
+      ko: "“<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>” 초안이 ICLR 2024 Global AI Cultures 워크숍에 채택되었다",
     },
     {
       date: "2022/10",
@@ -90,12 +90,12 @@ window.SITE_DATA = {
     {
       date: "2026/12/01",
       en: "had a workshop at Charité with Psychiatry department, presenting “Building &amp; Running a Voice-Based AI Companion for a Field Study RCT Safely”",
-      ko: "샤리테 정신의학과와 워크숍을 진행하며 “Building &amp; Running a Voice-Based AI Companion for a Field Study RCT Safely”를 발표했다",
+      ko: "베를린의 샤리테 정신의학과와 워크숍을 진행하며 “Building &amp; Running a Voice-Based AI Companion for a Field Study RCT Safely”를 발표했다",
     },
     {
       date: "2026/11/05",
       en: "organised the workshop “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2026\">Editable World – Law, Policy, and Governance in ‘Phygital Realities’</a>” in Munich",
-      ko: "뮌헨에서 워크숍 “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2026\">Editable World – Law, Policy, and Governance in ‘Phygital Realities’</a>”를 기획했다",
+      ko: "뮌헨에서 워크숍 “<a href=\"https://humanet3.mpg.de/our-work/#workshop-2026\">Editable World – Law, Policy, and Governance in ‘Phygital Realities’</a>”를 주최했다",
     },
     {
       date: "2026/11",
@@ -114,13 +114,13 @@ window.SITE_DATA = {
     },
     {
       date: "2026/08",
-      en: "attended the Future of Synthetic Relationships Workshop of the sHAI Group at Soeterbeeck (Radboud University)",
-      ko: "라드바우드 대학교 Soeterbeeck에서 열린 sHAI 그룹의 Future of Synthetic Relationships 워크숍에 참가했다",
+      en: "attended the Future of Synthetic Relationships Workshop of the sHAI Group at Soeterbeeck (Radboud University, Netherlands)",
+      ko: "라드바우드 대학교 Soeterbeeck에서 열린 sHAI 그룹의 Future of Synthetic Relationships 워크숍에 참가했다 (라드바우드 대학교, 네덜란드)",
     },
     {
       date: "2026/06",
-      en: "attended “Generative AI and Society: What's at stake?” at the Weizenbaum Institute, Berlin",
-      ko: "베를린 바이첸바움 연구소의 “Generative AI and Society: What's at stake?”에 참가했다",
+      en: "attended 2026 Weizenbaum Conference, “Generative AI and Society: What's at stake?”, (Berlin, Germany)",
+      ko: "2026 바이첸바움 학회 “Generative AI and Society: What's at stake?”에 참가했다 (베를린, 독일)",
     },
     {
       date: "2026/05/07",
@@ -130,7 +130,7 @@ window.SITE_DATA = {
     {
       date: "2026/05",
       en: "served as program chair of the <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a> at Harnack House, Berlin",
-      ko: "베를린 하르나크 하우스에서 열린 <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a>의 프로그램 위원장을 맡았다",
+      ko: "하르나크 하우스에서 진행된 <a href=\"https://machinebehavior.science/machine%2Bbehavior-2026\">Machine + Behaviour Conference 2026</a>의 프로그램 위원을 맡았다 (베를린, 독일)",
     },
     {
       date: "2026/04",
@@ -145,7 +145,7 @@ window.SITE_DATA = {
     {
       date: "2025/07",
       en: "attended the EASP Summer School 2025 at the University of Kent, Canterbury",
-      ko: "캔터베리 켄트 대학교에서 열린 유럽사회심리학회(EASP) 여름학교 2025에 참가했다",
+      ko: "캔터베리 켄트 대학교에서 열린 유럽사회심리학회(EASP) 여름학교 2025에 참가했다 (켄트, 영국)",
     },
     {
       date: "2025/06",
@@ -164,13 +164,13 @@ window.SITE_DATA = {
     },
     {
       date: "2025/04",
-      en: "spoke on a panel about generative AI's increasing energy demand at the Institute for Green Transformation (online)",
-      ko: "녹색전환연구소 패널 토론에서 생성형 AI의 에너지 수요 증가에 대해 발표했다 (온라인)",
+      en: "spoke on a panel about generative AI's increasing energy demand at the Institute for Green Transformation (Korea, online)",
+      ko: "녹색전환연구소 패널 토론에서 생성형 AI의 에너지 수요 증가에 대해 발표했다 (한국, 온라인)",
     },
     {
       date: "2025/03",
-      en: "attended the Responsible ML Winter School in Umeå",
-      ko: "우메오에서 열린 Responsible ML 겨울학교에 참가했다",
+      en: "attended the Responsible ML Winter School in Umeå (Umeå, Sweden)",
+      ko: "우메오에서 열린 Responsible ML 겨울학교에 참가했다 (우메오, 스웨덴)",
     },
     {
       date: "2025/02/13",
@@ -179,8 +179,8 @@ window.SITE_DATA = {
     },
     {
       date: "2024/07",
-      en: "attended the UNODA and SIPRI Workshop on Responsible AI for Peace and Security in Lisbon",
-      ko: "리스본에서 열린 UNODA·SIPRI 평화와 안보를 위한 책임 있는 AI 워크숍에 참가했다",
+      en: "attended the UNODA and SIPRI Workshop on Responsible AI for Peace and Security in Lisbon, Portugal",
+      ko: "리스본에서 열린 UNODA·SIPRI 평화와 안보를 위한 책임 있는 AI 워크숍에 참가했다 (리스본, 포르투갈)",
     },
     {
       date: "2024/06",
@@ -189,13 +189,13 @@ window.SITE_DATA = {
     },
     {
       date: "2024/05",
-      en: "presented “<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>” at the ICLR 2024 Global AI Cultures Workshop, Vienna",
-      ko: "빈에서 열린 ICLR 2024 Global AI Cultures 워크숍에서 “<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>”를 발표했다",
+      en: "presented “<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>” at the ICLR 2024 Global AI Cultures Workshop, Vienna, Austria",
+      ko: "빈에서 열린 ICLR 2024 Global AI Cultures 워크숍에서 “<a href=\"https://globalaicultures.github.io/pdf/7_k_datasets_the_more_the_merrie.pdf\">K-Datasets: The More The Merrier?</a>”를 발표했다 (비엔나, 오스트리아)",
     },
     {
       date: "2024/05",
-      en: "attended “Computational Social Science: Advances, Challenges and Opportunities” in Como",
-      ko: "코모에서 열린 “Computational Social Science: Advances, Challenges and Opportunities”에 참가했다",
+      en: "attended “Computational Social Science: Advances, Challenges and Opportunities” in Como, Italy",
+      ko: "코모에서 열린 “Computational Social Science: Advances, Challenges and Opportunities”에 참가했다 (꼬모, 이탈리아)",
     },
     {
       date: "2024/05",
@@ -224,8 +224,8 @@ window.SITE_DATA = {
     },
     {
       date: "2023/07",
-      en: "attended IC2S2 2023, the 9th International Conference on Computational Social Science, in Copenhagen",
-      ko: "코펜하겐에서 열린 제9회 국제 계산사회과학 학회(IC2S2 2023)에 참가했다",
+      en: "attended IC2S2 2023, the 9th International Conference on Computational Social Science, in Copenhagen, Denmark",
+      ko: "코펜하겐에서 열린 제9회 국제 전산사회과학 학회(IC2S2 2023)에 참가했다 (코펜하겐, 덴마크)",
     },
     {
       date: "2022/11",
@@ -235,7 +235,7 @@ window.SITE_DATA = {
     {
       date: "2022/07",
       en: "attended the Summer Institute in Computational Social Science (SICSS) of the University of Helsinki (online)",
-      ko: "헬싱키 대학교의 계산사회과학 여름학교(SICSS)에 참가했다 (온라인)",
+      ko: "헬싱키 대학교의 전산사회과학 여름학교(SICSS)에 참가했다 (온라인)",
     },
   ],
 };

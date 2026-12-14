@@ -98,7 +98,6 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 /* the wiggly line under news / activities, traced from the mockup:
    its height scales with the page width so the wiggle keeps its shape */
 .hline.wiggle { height: 2.5vw; bottom: -1.15vw; }
-.hline.mobile-wiggle { display: none; }   /* phones only, see below */
 .hline path, .vline path {
   fill: none;
   stroke: var(--line);
@@ -317,9 +316,6 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 /* ---------- small screens: stack the columns ---------- */
 @media (max-width: 720px) {
   .row { grid-template-columns: 1fr; }
-  /* phones: the header line is the hand-drawn wiggle instead of the straight line */
-  .header .hline:not(.mobile-wiggle) { display: none; }
-  .header .hline.mobile-wiggle { display: block; height: 14px; bottom: -7px; }
   .vline { display: none; }
   .header { padding: 2rem 0 1.25rem; row-gap: 1rem; }
   .nav { justify-content: center; padding: 0 16px; }

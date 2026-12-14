@@ -186,6 +186,8 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 /* ---------- about page photo ---------- */
 .about-photo { margin: 3rem auto 0; width: 55%; max-width: 20rem; }
 .about-photo img { display: block; width: 100%; height: auto; }
+.about-photo.clickable { cursor: pointer; }
+.about-photo.clickable:focus-visible { outline: 1.5px solid var(--ink); outline-offset: 4px; }
 
 /* ---------- cv page ---------- */
 .sidebar { text-align: center; }

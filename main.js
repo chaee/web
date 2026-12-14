@@ -63,17 +63,34 @@
     try { localStorage.setItem("theme", THEMES[i].name); } catch (err) {}
   });
 
-  // ---------- about page: one random photo from about-carousel/ ----------
+  // ---------- about page: random photo from about-carousel/; click for another ----------
   var photo = document.querySelector(".about-photo");
   if (photo && window.fetch) {
     fetch("about-carousel.json", { cache: "no-cache" })
       .then(function (r) { return r.json(); })
       .then(function (names) {
         if (!names || !names.length) return;
-        var name = names[Math.floor(Math.random() * names.length)];
         var img = photo.querySelector("img");
+        var current = -1;
+        var show = function () {
+          var i = Math.floor(Math.random() * names.length);
+          if (names.length > 1) while (i === current) i = Math.floor(Math.random() * names.length);
+          current = i;
+          img.src = "about-carousel/" + encodeURIComponent(names[i]);
+        };
         img.onload = function () { photo.hidden = false; };
-        img.src = "about-carousel/" + encodeURIComponent(name);
+        show();
+        if (names.length > 1) {
+          photo.classList.add("clickable");
+          photo.setAttribute("role", "button");
+          photo.setAttribute("tabindex", "0");
+          photo.setAttribute("aria-label", "Show another photo");
+          photo.title = "click for another photo";
+          photo.addEventListener("click", show);
+          photo.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); }
+          });
+        }
       })
       .catch(function () { /* no list (e.g. local preview): show nothing */ });
   }

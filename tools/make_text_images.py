@@ -57,7 +57,7 @@ TEXTS = {
     "service-ko": ("medium", "그 외", 0.04),
     # long cv section headings
     "position-en": ("medium", "current position", 0.04),
-    "position-ko": ("medium", "현재 직위", 0.04),
+    "position-ko": ("medium", "현재", 0.04),
     "workexp-en": ("medium", "research & work experience", 0.04),
     "workexp-ko": ("medium", "경력", 0.04),
     "funding-en": ("medium", "third-party funding & scholarships", 0.04),

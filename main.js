@@ -63,7 +63,7 @@
     try { localStorage.setItem("theme", THEMES[i].name); } catch (err) {}
   });
 
-  // ---------- about page: photos from about-carousel/ in file-name order; click for the next ----------
+  // ---------- about page: random first photo from about-carousel/; each click shows the next by file name ----------
   var photo = document.querySelector(".about-photo");
   if (photo && window.fetch) {
     fetch("about-carousel.json", { cache: "no-cache" })
@@ -83,7 +83,7 @@
           if (caption) caption.textContent = img.alt;      // file name without extension
         };
         img.onload = function () { photo.hidden = false; };
-        show(0);
+        show(Math.floor(Math.random() * names.length));   // start at a random photo, then go on in name order
         if (names.length > 1) {
           photo.classList.add("clickable");
           photo.setAttribute("role", "button");

@@ -1,122 +1,202 @@
 {
  "_box": {
   "top": 812,
-  "bottom": -143,
+  "bottom": -153,
   "upm": 1000
  },
  "name-en": {
   "text": "Chaewon Yun",
   "w": 5626,
-  "h": 955
+  "h": 965
  },
  "name-ko": {
   "text": "윤채원",
   "w": 2307,
-  "h": 955
+  "h": 965
  },
  "news-en": {
   "text": "news",
   "w": 2472,
-  "h": 955
+  "h": 965
  },
  "news-ko": {
   "text": "소식",
   "w": 1607,
-  "h": 955
+  "h": 965
  },
  "activities-en": {
   "text": "activities",
   "w": 5497,
-  "h": 955
+  "h": 965
  },
  "activities-ko": {
   "text": "활동",
   "w": 1656,
-  "h": 955
+  "h": 965
  },
  "about-en": {
   "text": "about",
   "w": 3052,
-  "h": 955
+  "h": 965
  },
  "about-ko": {
   "text": "소개",
   "w": 1667,
-  "h": 955
+  "h": 965
  },
  "cv": {
   "text": "cv",
   "w": 1043,
-  "h": 955
+  "h": 965
  },
  "contact-en": {
   "text": "contact",
   "w": 3275,
-  "h": 955
+  "h": 965
  },
  "contact-ko": {
   "text": "연락처",
   "w": 2579,
-  "h": 955
+  "h": 965
  },
  "education-en": {
   "text": "education",
   "w": 4128,
-  "h": 955
+  "h": 965
  },
  "education-ko": {
   "text": "학력",
   "w": 1702,
-  "h": 955
+  "h": 965
  },
  "publications-en": {
   "text": "publications",
   "w": 5340,
-  "h": 955
+  "h": 965
  },
  "publications-ko": {
   "text": "논문 및 출판",
   "w": 4094,
-  "h": 955
+  "h": 965
  },
  "grants-en": {
   "text": "grants, awards & funding",
   "w": 10532,
-  "h": 955
+  "h": 965
  },
  "grants-ko": {
   "text": "연구비 및 수상",
   "w": 5106,
-  "h": 955
+  "h": 965
  },
  "experience-en": {
   "text": "research & professional experience",
   "w": 14417,
-  "h": 955
+  "h": 965
  },
  "experience-ko": {
-  "text": "연구 및 경력",
-  "w": 4283,
-  "h": 955
+  "text": "경력",
+  "w": 1651,
+  "h": 965
  },
  "talks-en": {
   "text": "selected invited talks & presentations",
   "w": 15917,
-  "h": 955
+  "h": 965
  },
  "talks-ko": {
-  "text": "초청 강연 및 발표",
-  "w": 6140,
-  "h": 955
+  "text": "발표",
+  "w": 1594,
+  "h": 965
  },
  "service-en": {
   "text": "peer review, science communication & training",
   "w": 19167,
-  "h": 955
+  "h": 965
  },
  "service-ko": {
-  "text": "심사, 과학 커뮤니케이션 및 교육",
-  "w": 11872,
-  "h": 955
+  "text": "그 외",
+  "w": 1695,
+  "h": 965
+ },
+ "position-en": {
+  "text": "current position",
+  "w": 6834,
+  "h": 965
+ },
+ "position-ko": {
+  "text": "현재 직위",
+  "w": 3585,
+  "h": 965
+ },
+ "workexp-en": {
+  "text": "research & work experience",
+  "w": 11296,
+  "h": 965
+ },
+ "workexp-ko": {
+  "text": "경력",
+  "w": 1651,
+  "h": 965
+ },
+ "funding-en": {
+  "text": "third-party funding & scholarships",
+  "w": 15080,
+  "h": 965
+ },
+ "funding-ko": {
+  "text": "연구비 및 장학금",
+  "w": 5926,
+  "h": 965
+ },
+ "presentations-en": {
+  "text": "invited talks & conference presentations",
+  "w": 16863,
+  "h": 965
+ },
+ "presentations-ko": {
+  "text": "발표",
+  "w": 1594,
+  "h": 965
+ },
+ "scicomm-en": {
+  "text": "science communication",
+  "w": 9580,
+  "h": 965
+ },
+ "scicomm-ko": {
+  "text": "과학 커뮤니케이션",
+  "w": 7021,
+  "h": 965
+ },
+ "organisation-en": {
+  "text": "academic organisation & service",
+  "w": 13186,
+  "h": 965
+ },
+ "organisation-ko": {
+  "text": "학술 행사 조직 및 심사",
+  "w": 8132,
+  "h": 965
+ },
+ "trainings-en": {
+  "text": "trainings & activities",
+  "w": 8909,
+  "h": 965
+ },
+ "trainings-ko": {
+  "text": "교육 및 활동",
+  "w": 4123,
+  "h": 965
+ },
+ "languages-en": {
+  "text": "languages",
+  "w": 4234,
+  "h": 965
+ },
+ "languages-ko": {
+  "text": "언어",
+  "w": 1620,
+  "h": 965
  }
 }

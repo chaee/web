@@ -14,6 +14,7 @@ Output: img/text/<id>.svg, plus img/text/manifest.json (sizes, used for the
 <img width/height> attributes).
 """
 import argparse
+import html
 import json
 import os
 
@@ -48,11 +49,28 @@ TEXTS = {
     "grants-en": ("medium", "grants, awards & funding", 0.04),
     "grants-ko": ("medium", "연구비 및 수상", 0.04),
     "experience-en": ("medium", "research & professional experience", 0.04),
-    "experience-ko": ("medium", "연구 및 경력", 0.04),
+    "experience-ko": ("medium", "경력", 0.04),
     "talks-en": ("medium", "selected invited talks & presentations", 0.04),
-    "talks-ko": ("medium", "초청 강연 및 발표", 0.04),
+    "talks-ko": ("medium", "발표", 0.04),
     "service-en": ("medium", "peer review, science communication & training", 0.04),
-    "service-ko": ("medium", "심사, 과학 커뮤니케이션 및 교육", 0.04),
+    "service-ko": ("medium", "그 외", 0.04),
+    # long cv section headings
+    "position-en": ("medium", "current position", 0.04),
+    "position-ko": ("medium", "현재 직위", 0.04),
+    "workexp-en": ("medium", "research & work experience", 0.04),
+    "workexp-ko": ("medium", "경력", 0.04),
+    "funding-en": ("medium", "third-party funding & scholarships", 0.04),
+    "funding-ko": ("medium", "연구비 및 장학금", 0.04),
+    "presentations-en": ("medium", "invited talks & conference presentations", 0.04),
+    "presentations-ko": ("medium", "발표", 0.04),
+    "scicomm-en": ("medium", "science communication", 0.04),
+    "scicomm-ko": ("medium", "과학 커뮤니케이션", 0.04),
+    "organisation-en": ("medium", "academic organisation & service", 0.04),
+    "organisation-ko": ("medium", "학술 행사 조직 및 심사", 0.04),
+    "trainings-en": ("medium", "trainings & activities", 0.04),
+    "trainings-ko": ("medium", "교육 및 활동", 0.04),
+    "languages-en": ("medium", "languages", 0.04),
+    "languages-ko": ("medium", "언어", 0.04),
 }
 
 
@@ -124,7 +142,7 @@ def main():
         d = pen.getCommands()
         svg = (
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width:.0f} {height:.0f}" '
-            f'role="img" aria-label="{text}"><path fill="{INK}" d="{d}"/></svg>\n'
+            f'role="img" aria-label="{html.escape(text)}"><path fill="{INK}" d="{d}"/></svg>\n'
         )
         with open(os.path.join(args.out, key + ".svg"), "w") as f:
             f.write(svg)

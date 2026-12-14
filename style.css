@@ -26,10 +26,14 @@ a { color: inherit; text-decoration: none; }
    tools/make_text_images.py); they scale with the surrounding font-size */
 img.txt {
   display: inline-block;
-  height: 0.955em;
+  height: 0.965em;
   width: auto;
-  vertical-align: -0.143em;
+  vertical-align: -0.153em;
+  max-width: 100%;          /* long headings shrink to fit narrow screens */
+  object-fit: contain;
+  object-position: left center;
 }
+.section-title img.txt, .name img.txt { object-position: center; }
 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
 /* ---------- language switching ---------- */
@@ -178,18 +182,13 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 .cv-pubs li { margin-bottom: 0.7rem; }
 .cv p { margin: 0 0 0.8rem; }
 
-.pdf-pages { max-width: 50rem; }
-.pdf-pages canvas {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin-bottom: 1rem;
-  background: #fff;
-  border: 1.3px solid var(--line);
+.cv h4 {
+  font-style: italic;
+  font-weight: 400;
+  margin: 1.2rem 0 0.5rem;
 }
-.pdf-status { font-style: italic; opacity: 0.7; }
-.cv-pdf-fallback { font-size: 0.95rem; margin: 0.75rem 0 0; }
-.cv-pdf-fallback a { text-decoration: underline; text-underline-offset: 3px; }
+.cv dd ul { margin: 0.35rem 0 0; padding-left: 1.1rem; }
+.cv dd li { margin-bottom: 0.2rem; }
 
 /* ---------- small screens: stack the columns ---------- */
 @media (max-width: 720px) {
@@ -212,6 +211,8 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   .cv-list { grid-template-columns: 1fr; row-gap: 0.15rem; }
   .cv-list dd { margin-bottom: 0.8rem; }
   .cv-list dt { font-size: 0.9em; opacity: 0.75; }
+  .cv h3 { font-size: 1.6em; }
+  .cv, .cv-list, .cv-list dd { min-width: 0; overflow-wrap: anywhere; }
 }
 .mobile-title { display: none; }
 .cv-pubs a, .cv-list a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }

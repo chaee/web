@@ -10,7 +10,7 @@ window.SITE_DATA = {
     {
       date: "2027",
       en: "the humanet3 group was extended by the Max Planck Society for 2027–2028",
-      ko: "humanet3 그룹이 막스 플랑크 협회로부터 2027–2028년 연장 지원을 받았다",
+      ko: "humanet3 그룹이 막스 플랑크 소사이어티로부터 2027–2028년 연장 지원을 받았다",
     },
     {
       date: "2026/10",
@@ -39,7 +39,7 @@ window.SITE_DATA = {
     },
     {
       date: "2025/06",
-      en: "humanet3 group won the <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a>",
+      en: "the humanet3 group won the <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a>",
       ko: "humanet3 그룹이 <a href=\"https://www.diejungeakademie.de/en/projekte/best-research-environment-award/shortlist-2024\">Best Research Environment Award</a>를 받았다",
     },
     {
@@ -76,17 +76,7 @@ window.SITE_DATA = {
       date: "2022/10",
       en: "received EXPERIENCE @ F7 funding (DigiLab, RWTH Aachen) for an interdisciplinary master's thesis",
       ko: "아헨공대 DigiLab의 EXPERIENCE @ F7 지원으로 학제간 석사 논문 연구비를 받았다",
-    },
-    {
-      date: "2013/07",
-      en: "received the Alumni Scholarship of the class of '86, Political Science and Diplomacy, Yonsei University",
-      ko: "연세대학교 정치외교학과 86학번 동문 장학금을 받았다",
-    },
-    {
-      date: "2013/03",
-      en: "received the Excellence in Humanities and Social Sciences scholarship of the Korean Ministry of Education (until 2015)",
-      ko: "교육부 인문사회계 우수 장학금을 받았다 (2015년까지)",
-    },
+    }
   ],
 
   activities: [
@@ -244,16 +234,6 @@ window.SITE_DATA = {
       date: "2022/07",
       en: "attended the Summer Institute in Computational Social Science (SICSS) of the University of Helsinki (online)",
       ko: "헬싱키 대학교의 계산사회과학 여름학교(SICSS)에 참가했다 (온라인)",
-    },
-    {
-      date: "2019/09",
-      en: "completed the AWS Technical Essentials and Architecting on AWS trainings",
-      ko: "AWS Technical Essentials와 Architecting on AWS 교육을 이수했다",
-    },
-    {
-      date: "2015/07",
-      en: "attended the Machine Learning Summer School at KAIST (online)",
-      ko: "KAIST 기계학습 여름학교에 참가했다 (온라인)",
     },
   ],
 };

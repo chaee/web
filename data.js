@@ -9,7 +9,7 @@
 window.SITE_DATA = {
   news: [
     {
-      date: "2026/09/30",
+      date: "2026/10/29",
       en: "the <a href=\"https://www.ifbhh.de/die-ifb-hamburg/presse/archiv/foerderung-fuer-soziale-innovationen-das-sind-die-neuen-updatehamburg-projekte-2026-14690\">MERA project</a> was selected for #UpdateHamburg 2026 funding by IFB Hamburg",
       ko: "<a href=\"https://www.ifbhh.de/die-ifb-hamburg/presse/archiv/foerderung-fuer-soziale-innovationen-das-sind-die-neuen-updatehamburg-projekte-2026-14690\">MERA 프로젝트</a>가 IFB 함부르크의 #UpdateHamburg 2026 지원 사업에 선정되었다",
     },

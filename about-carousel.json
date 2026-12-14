@@ -1,0 +1,15 @@
+---
+layout: null
+---
+{%- comment -%}
+  Built by GitHub Pages (Jekyll) on every push: lists the images in
+  about-carousel/ so about.html can show a random one. Nothing to edit here;
+  just add or remove image files in that folder.
+{%- endcomment -%}
+{%- assign exts = ".jpg,.jpeg,.png,.gif,.webp,.avif,.JPG,.JPEG,.PNG,.GIF,.WEBP" | split: "," -%}
+{%- assign first = true -%}
+[{%- for f in site.static_files -%}
+{%- if f.path contains "/about-carousel/" and exts contains f.extname -%}
+{%- unless first -%},{%- endunless -%}{{ f.name | jsonify }}{%- assign first = false -%}
+{%- endif -%}
+{%- endfor -%}]

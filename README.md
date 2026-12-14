@@ -39,3 +39,10 @@ computer; the usage is at the top of the script.
 The round button next to en/ko cycles the background through yellow, navy,
 green and teal; the choice is remembered per visitor. Colours are defined at
 the top of `style.css` (`html[data-theme=...]`) and listed in `THEMES` in `main.js`.
+
+## About-page photo
+
+Put images (jpg, png, gif, webp, avif) in `about-carousel/` and push; the about
+page shows one at random on each visit. GitHub Pages' Jekyll build writes the
+list of files into `about-carousel.json` automatically. In a local preview
+(`python3 -m http.server`) that list isn't built, so no photo appears there.

@@ -63,6 +63,21 @@
     try { localStorage.setItem("theme", THEMES[i].name); } catch (err) {}
   });
 
+  // ---------- about page: one random photo from about-carousel/ ----------
+  var photo = document.querySelector(".about-photo");
+  if (photo && window.fetch) {
+    fetch("about-carousel.json", { cache: "no-cache" })
+      .then(function (r) { return r.json(); })
+      .then(function (names) {
+        if (!names || !names.length) return;
+        var name = names[Math.floor(Math.random() * names.length)];
+        var img = photo.querySelector("img");
+        img.onload = function () { photo.hidden = false; };
+        img.src = "about-carousel/" + encodeURIComponent(name);
+      })
+      .catch(function () { /* no list (e.g. local preview): show nothing */ });
+  }
+
   // ---------- render news / activities ----------
   function render(listId, items) {
     var el = document.getElementById(listId);

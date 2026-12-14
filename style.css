@@ -183,6 +183,10 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
 .prose a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .todo { opacity: 0.6; font-style: italic; }
 
+/* ---------- about page photo ---------- */
+.about-photo { margin: 3rem auto 0; width: 55%; max-width: 20rem; }
+.about-photo img { display: block; width: 100%; height: auto; }
+
 /* ---------- cv page ---------- */
 .sidebar { text-align: center; }
 .cv-switch {
@@ -247,6 +251,7 @@ html[data-lang="ko"] [lang="en"]:not(html) { display: none !important; }
   .cv-list { grid-template-columns: 1fr; row-gap: 0.15rem; }
   .cv-list dd { margin-bottom: 0.8rem; }
   .cv-list dt { font-size: 0.9em; opacity: 0.75; }
+  .about-photo { width: 60%; margin-top: 1.25rem; }
   .cv h3 { font-size: 1.6em; }
   .cv, .cv-list, .cv-list dd { min-width: 0; overflow-wrap: anywhere; }
 }

@@ -162,8 +162,8 @@ window.SITE_DATA = {
     },
     {
       date: "2025/06",
-      en: "attended “Empowering People in Online Spaces: Democracy and Well-being in Digital Societies” at the Weizenbaum Institute, Berlin",
-      ko: "베를린 바이첸바움 연구소의 “Empowering People in Online Spaces: Democracy and Well-being in Digital Societies”에 참가했다",
+      en: "attended <a href=\"https://www.weizenbaum-institut.de/en/news/detail/empowering-people-in-online-spaces-democracy-and-well-being-in-digital-societies-1/\">The Weizenbaum Conference 2025</a>, “Empowering People in Online Spaces: Democracy and Well-being in Digital Societies”",
+      ko: "<a href=\"https://www.weizenbaum-institut.de/en/news/detail/empowering-people-in-online-spaces-democracy-and-well-being-in-digital-societies-1/\">바이첸바움 컨퍼런스 2025</a> “Empowering People in Online Spaces: Democracy and Well-being in Digital Societies”에 참가했다",
     },
     {
       date: "2025/05",

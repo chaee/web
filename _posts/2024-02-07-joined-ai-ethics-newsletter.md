@@ -1,8 +1,8 @@
 ---
 title: On writing AI ethics newsletter 
 title_ko: AI 윤리 레터를 읽고 쓰고 나누는 마음
-image: about-carousel/about.jpg
-image_alt: A picture of chaewon
+image: about-carousel/kaffee-kirsche.gif
+image_alt: A picture of dog with the leash on a cafe stool
 ---
 > 인간은 어떻게 이토록 폭력적인가? 동시에 인간은 어떻게 그토록 압도적인 폭력의 반대편에 설 수 있는가? 우리가 인간이라는 종에 속한다는 사실은 대체 무엇을 의미하는가? 
 > 한강, 2024년 노벨문학상 수상 기념 연설

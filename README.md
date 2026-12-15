@@ -15,7 +15,7 @@ A static site with no build step, hosted on GitHub Pages.
 | Colors, fonts, column width | the `:root` block at the top of `style.css` |
 
 Bilingual text is written as pairs: `<span lang="en">…</span><span lang="ko">…</span>`.
-The en/ko button shows one language and remembers the choice. `?lang=ko` in the URL also works.
+The en/한 button shows one language and remembers the choice. `?lang=ko` in the URL also works.
 
 ## Preview locally
 
@@ -36,7 +36,7 @@ computer; the usage is at the top of the script.
 
 ## Colour themes
 
-The round button next to en/ko cycles the background through yellow, navy,
+The round button next to en/한 cycles the background through yellow, navy,
 green and teal; the choice is remembered per visitor. Colours are defined at
 the top of `style.css` (`html[data-theme=...]`) and listed in `THEMES` in `main.js`.
 

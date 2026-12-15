@@ -20,8 +20,8 @@
     var btn = document.querySelector(".lang-toggle");
     if (btn) {
       btn.innerHTML = l === "en"
-        ? '<span class="on">en</span>/<span class="off">ko</span>'
-        : '<span class="off">en</span>/<span class="on">ko</span>';
+        ? '<span class="on">en</span>/<span class="off">한</span>'
+        : '<span class="off">en</span>/<span class="on">한</span>';
       btn.setAttribute("aria-label", l === "en" ? "한국어로 보기" : "View in English");
     }
   }
@@ -35,7 +35,7 @@
     apply(lang);
   });
 
-  // ---------- colour theme (round button next to en/ko) ----------
+  // ---------- colour theme (round button next to en/한) ----------
   var THEMES = [
     { name: "yellow", bg: "#ffc20a" },
     { name: "navy",   bg: "#081870" },

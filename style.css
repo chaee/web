@@ -12,7 +12,7 @@
 
 * { box-sizing: border-box; }
 
-/* ---------- colour themes (the round button next to en/ko) ---------- */
+/* ---------- colour themes (the round button next to en/한) ---------- */
 html[data-theme="navy"]  { --bg: #081870; --ink: #c4c6d4; --line: #c4c6d4; }
 html[data-theme="green"] { --bg: #004816; --ink: #c6c6c6; --line: #c6c6c6; }
 html[data-theme="teal"]  { --bg: #4aaab6; --ink: #111; }
